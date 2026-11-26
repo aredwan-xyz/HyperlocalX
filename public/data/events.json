@@ -1,0 +1,700 @@
+{
+  "generatedAt": "2026-11-26T09:06:02-05:00",
+  "windowStart": "2026-11-26",
+  "windowEnd": "2026-12-10",
+  "timezone": "America/Toronto",
+  "events": [
+    {
+      "id": "rom-free-main-floor-fall-2026",
+      "name": "ROM Free Main Floor",
+      "dateLabel": "Through Nov 29 · Royal Ontario Museum",
+      "startDate": "2026-09-25",
+      "endDate": "2026-11-29",
+      "description": "Explore the museum’s first-floor galleries and select programs at no cost. Reserve a Free Main Floor ticket in advance; some special exhibitions are excluded.",
+      "categories": [
+        "culture",
+        "science",
+        "free"
+      ],
+      "price": "FREE · ADVANCE TICKET REQUIRED",
+      "featured": true,
+      "url": "https://www.rom.on.ca/whats-on/special-programs/free-main-floor",
+      "sourceType": "official"
+    },
+    {
+      "id": "toronto-biennial-2026",
+      "name": "Toronto Biennial of Art",
+      "dateLabel": "Through Dec 20 · Citywide",
+      "startDate": "2026-09-26",
+      "endDate": "2026-12-20",
+      "description": "Contemporary art across multiple Toronto venues, with free admission and registration for select programs.",
+      "categories": [
+        "culture",
+        "free"
+      ],
+      "price": "FREE",
+      "featured": true,
+      "url": "https://torontobiennial.org/faqs/",
+      "sourceType": "official"
+    },
+    {
+      "id": "distillery-winter-village-opening-2026-11-12",
+      "name": "Distillery Winter Village",
+      "dateLabel": "Nov 12–Jan 3 · Distillery District · ticketed entry varies by date and time",
+      "startDate": "2026-11-12",
+      "endDate": "2027-01-03",
+      "description": "Toronto’s holiday market in the Distillery Historic District, with lights, food and drink, local artisans, carollers, Santa and seasonal entertainment. Admission is free at select times; tickets are required for some evenings and dates and start at $16 + HST and service charge.",
+      "categories": [
+        "culture",
+        "design",
+        "night"
+      ],
+      "price": "FREE AT SELECT TIMES · OTHERWISE FROM $16 + HST/FEES",
+      "featured": true,
+      "url": "https://thedistillerywintervillage.com/Index",
+      "sourceType": "official"
+    },
+    {
+      "id": "european-union-film-festival-toronto-2026",
+      "name": "European Union Film Festival Toronto",
+      "dateLabel": "Nov 12–26 · Spadina Theatre, Alliance Française",
+      "startDate": "2026-11-12",
+      "endDate": "2026-11-26",
+      "description": "Two weeks of European cinema with screenings at 6:00 PM and 8:30 PM on most evenings. General admission is free with same-day rush tickets on a first-come basis; limited advance tickets are also sold. Check the official schedule for exceptions and individual film times.",
+      "categories": [
+        "culture",
+        "free"
+      ],
+      "price": "FREE RUSH TICKETS · FIRST COME, FIRST SERVED",
+      "featured": true,
+      "url": "https://euffto.com/schedule/",
+      "sourceType": "official"
+    },
+    {
+      "id": "holiday-hills-stackt-2026",
+      "name": "Holiday Hills at STACKT",
+      "dateLabel": "Nov 13–Jan 3 · Tue–Fri 4–11 PM, Sat–Sun noon–11 PM · Closed Mondays",
+      "startDate": "2026-11-13",
+      "endDate": "2027-01-03",
+      "description": "A seasonal downtown pop-up with festive installations, games, food and drink, local shopping, Santa visits and live performances. Individual activities, events and purchases can have separate access rules and costs; check the official schedule.",
+      "categories": [
+        "culture",
+        "design",
+        "night"
+      ],
+      "price": "ACTIVITY ACCESS AND COSTS VARY",
+      "featured": true,
+      "url": "https://stacktmarket.com/holiday-hills/",
+      "sourceType": "official"
+    },
+    {
+      "id": "gather-in-toronto-market-gallery-2026",
+      "name": "GATHER in Toronto",
+      "dateLabel": "On display through Nov 29 · Wed–Sun, 11 AM–4 PM · Market Gallery",
+      "startDate": "2026-11-16",
+      "endDate": "2026-11-29",
+      "description": "Free exhibition connecting Toronto stories of sport, civic life and community through contemporary art and works from the City’s collections. Above St. Lawrence Market; the gallery is open Wednesday to Sunday.",
+      "categories": [
+        "culture",
+        "free"
+      ],
+      "price": "FREE ADMISSION",
+      "featured": false,
+      "url": "https://www.toronto.ca/explore-enjoy/history-art-culture/museums/market-gallery/",
+      "sourceType": "official"
+    },
+    {
+      "id": "st-lawrence-winter-market-2026",
+      "name": "St. Lawrence Winter Market",
+      "dateLabel": "Nov 19–Dec 22 · Market Street, St. Lawrence Market",
+      "startDate": "2026-11-19",
+      "endDate": "2026-12-22",
+      "description": "Free outdoor holiday market supporting local businesses and artisans, with weekend maker and vintage vendors, seasonal entertainment and free rotating attractions. Opening weekend includes Cirque du Soleil artists on Nov 21 and the Santa Claus Parade ends at the market on Nov 22.",
+      "categories": [
+        "business",
+        "culture",
+        "free"
+      ],
+      "price": "FREE ADMISSION · SOME ACTIVITIES MAY HAVE SEPARATE TERMS",
+      "featured": true,
+      "url": "https://www.toronto.ca/wintermarket/",
+      "sourceType": "official"
+    },
+    {
+      "id": "harbourfrost-harbourfront-2026",
+      "name": "HarbourFrost at Harbourfront Centre",
+      "dateLabel": "Nov 20–Dec 20 · Fri 5–9 PM, Sat noon–9 PM, Sun noon–6 PM",
+      "startDate": "2026-11-20",
+      "endDate": "2026-12-20",
+      "description": "A waterfront winter festival with festive performances, lights, fire shows, roaming circus performers, a seasonal market and family activities. Festival admission is free; some related events may have separate admission.",
+      "categories": [
+        "culture",
+        "free",
+        "night"
+      ],
+      "price": "FREE FESTIVAL ADMISSION · SOME RELATED EVENTS MAY COST EXTRA",
+      "featured": true,
+      "url": "https://harbourfrontcentre.com/series/harbourfrost/",
+      "sourceType": "official"
+    },
+    {
+      "id": "401-richmond-holiday-open-house-2026",
+      "name": "401 Richmond Holiday Open House",
+      "dateLabel": "Thu Nov 26 · 5–8 PM · 401 Richmond St W.",
+      "startDate": "2026-11-26",
+      "endDate": "2026-11-26",
+      "description": "A free building-wide open house with galleries, artist and maker markets, hands-on activities, dance demonstrations, screenings, a licensed café and more.",
+      "categories": [
+        "culture",
+        "design",
+        "free"
+      ],
+      "price": "FREE",
+      "featured": false,
+      "url": "https://401richmond.com/event/holiday-open-house-2026/",
+      "sourceType": "official"
+    },
+    {
+      "id": "ai-tinkerers-toronto-legal-tech-clio-2026-11-26",
+      "name": "AI Tinkerers Toronto: Legal Tech with Clio",
+      "dateLabel": "Thu Nov 26 · 5–8 PM · Toronto (venue after approval)",
+      "startDate": "2026-11-26",
+      "endDate": "2026-11-26",
+      "description": "A practitioner-focused AI/ML builder meetup featuring work-in-progress demos and networking, with legal tech as this month’s theme. Attendance requires an application and organizer approval; the venue is shared with accepted attendees. The organizer says selected demos will be announced after review.",
+      "categories": [
+        "tech",
+        "engineering",
+        "business"
+      ],
+      "price": "APPLICATION + ORGANIZER APPROVAL REQUIRED · PRICE NOT LISTED",
+      "featured": true,
+      "url": "https://toronto.aitinkerers.org/p/ai-tinkerers-toronto-november-2026-meetup-legal-tech-with-clio",
+      "sourceType": "official"
+    },
+    {
+      "id": "fuel-ai-meetup-2026-11-26",
+      "name": "FUEL+ After Hours: AI Meetup with Chester Wong",
+      "dateLabel": "Thu Nov 26 · 5–7 PM · FUEL+, 469 Front St E.",
+      "startDate": "2026-11-26",
+      "endDate": "2026-11-26",
+      "description": "A small beginner-friendly session for startup and small-business builders: meet peers, see a practical AI demo and try ideas together. The organizer lists eight paid seats; purchase is required to reserve one.",
+      "categories": [
+        "tech",
+        "business",
+        "career"
+      ],
+      "price": "$10 · INCLUDES $10 FOOD & DRINK CREDIT · PURCHASE REQUIRED",
+      "featured": true,
+      "url": "https://www.meetup.com/toronto-small-business-ai-group/events/317399393/",
+      "sourceType": "official"
+    },
+    {
+      "id": "grafana-observability-lab-toronto-2026-11-26",
+      "name": "Grafana & Friends: Digital Experience Monitoring Lab",
+      "dateLabel": "Thu Nov 26 · 6–8 PM · Nokia Toronto Downtown, 100 Queens Quay E.",
+      "startDate": "2026-11-26",
+      "endDate": "2026-11-26",
+      "description": "Bring a laptop for hands-on work with frontend observability, session replay and synthetic monitoring, followed by Q&A and networking.",
+      "categories": [
+        "tech",
+        "engineering",
+        "science",
+        "career"
+      ],
+      "price": "PRICE NOT LISTED · RSVP REQUIRED",
+      "featured": false,
+      "url": "https://www.meetup.com/grafana-and-friends-toronto/events/317180726/",
+      "sourceType": "official"
+    },
+    {
+      "id": "toronto-java-agents-incidents-2026-11-26",
+      "name": "When Agents Go Rogue: Lessons from Recent AI Incidents",
+      "dateLabel": "Thu Nov 26 · 6:30–8:30 PM · Free Times Cafe, 320 College St.",
+      "startDate": "2026-11-26",
+      "endDate": "2026-11-26",
+      "description": "A beginner-friendly discussion of AI-agent incidents and practical controls for tools, permissions, human approval, monitoring and MCP.",
+      "categories": [
+        "tech",
+        "engineering",
+        "science",
+        "career",
+        "night"
+      ],
+      "price": "PRICE NOT LISTED · RSVP REQUIRED · CAFE PURCHASE ENCOURAGED",
+      "featured": false,
+      "url": "https://www.meetup.com/toronto-java-users-group/events/317360373/",
+      "sourceType": "official"
+    },
+    {
+      "id": "tpl-launch-business-funding-2026-11-26",
+      "name": "TPL: Get Ready to Launch Your Business — Find the Money",
+      "dateLabel": "Thu Nov 26 · 6–8 PM · Toronto Reference Library",
+      "startDate": "2026-11-26",
+      "endDate": "2026-11-26",
+      "description": "A Toronto Public Library Entrepreneur in Residence session on business funding options, including loans, microloans, grants, sponsorship and revenue, plus how to approach funders. Registration is required; check the library page for current availability.",
+      "categories": [
+        "business",
+        "career"
+      ],
+      "price": "REGISTRATION REQUIRED · CHECK AVAILABILITY",
+      "featured": true,
+      "url": "https://tpl.bibliocommons.com/v2/events/6a99bba4341bb11431eea279",
+      "sourceType": "official"
+    },
+    {
+      "id": "aurora-christmas-market-2026",
+      "name": "Aurora Christmas Market",
+      "dateLabel": "Nov 27–29 & Dec 4–6 · 5–8:30 PM · Aurora Town Square",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-06",
+      "description": "A free two-weekend GTA holiday market with seasonal vendors, food, hands-on workshops and activities. Different vendors are on site each night.",
+      "categories": [
+        "culture",
+        "design",
+        "free",
+        "night"
+      ],
+      "price": "FREE ADMISSION",
+      "featured": true,
+      "url": "https://www.aurora.ca/recreation-arts-and-culture/specialevents/christmas-market/",
+      "sourceType": "official"
+    },
+    {
+      "id": "clay-space-studio-holiday-sale-2026",
+      "name": "Clay Space Studio Holiday Sale",
+      "dateLabel": "Nov 27–29 · 1324 Gerrard St E.",
+      "startDate": "2026-11-27",
+      "endDate": "2026-11-29",
+      "description": "Browse the studio’s 2026 ceramics collection and work by guest potters Dianne Lee and Thomas Bollmann. Hours vary by day; check the organizer page before visiting.",
+      "categories": [
+        "culture",
+        "design"
+      ],
+      "price": "PRICE NOT LISTED",
+      "featured": false,
+      "url": "https://clayspacestudio.com/workshops/clay-space-studio-holiday-sale-2026/",
+      "sourceType": "official"
+    },
+    {
+      "id": "ecosystem-connects-ai-tpl-2026-11-27",
+      "name": "Ecosystem Connects: AI and Beyond",
+      "dateLabel": "Fri Nov 27 · 9 AM–1 PM · Toronto Reference Library",
+      "startDate": "2026-11-27",
+      "endDate": "2026-11-27",
+      "description": "A City of Toronto half-day forum bringing government, industry, academia and startups together to discuss Toronto’s AI and emerging-technology ecosystem, commercialization and investment. Includes a keynote with Xanadu founder Christian Weedbrook. Registration requests require City approval; the venue is the Bram & Bluma Appel Salon.",
+      "categories": [
+        "tech",
+        "business",
+        "science",
+        "career"
+      ],
+      "price": "PRICE NOT LISTED · REGISTRATION + CITY APPROVAL REQUIRED",
+      "featured": true,
+      "url": "https://luma.com/v1hdm2em",
+      "sourceType": "official"
+    },
+    {
+      "id": "junction-window-wonderland-2026",
+      "name": "Window Wonderland: Junction AR Art Walk",
+      "dateLabel": "Nov 27–Jan 31 · Dundas St. W., The Junction",
+      "startDate": "2026-11-27",
+      "endDate": "2027-01-31",
+      "description": "A free, self-guided holiday art walk featuring 32 augmented-reality window installations. The animated layer uses the free Artivive app; an indoor artist showcase is also planned.",
+      "categories": [
+        "culture",
+        "design",
+        "free",
+        "tech"
+      ],
+      "price": "FREE · FREE ARTIVIVE APP FOR AR LAYER",
+      "featured": true,
+      "url": "https://torontojunction.ca/window-wonderland-2026",
+      "sourceType": "official"
+    },
+    {
+      "id": "markham-festival-of-lights-2026",
+      "name": "Festival of Lights on Main Street Markham",
+      "dateLabel": "Fri Nov 27 · 5:30–9 PM · Main St Markham, Hwy 7 to Bullock Dr.",
+      "startDate": "2026-11-27",
+      "endDate": "2026-11-27",
+      "description": "A Main Street holiday celebration with live performances, a winter-village market, Santa’s arrival, tree lighting and fireworks. The organizer lists several free activities; check details before travelling.",
+      "categories": [
+        "culture",
+        "night"
+      ],
+      "price": "PRICE NOT LISTED · SOME LISTED ACTIVITIES ARE FREE",
+      "featured": true,
+      "url": "https://www.mainstreetmarkham.com/festival-of-lights-2026",
+      "sourceType": "official"
+    },
+    {
+      "id": "one-of-a-kind-christmas-show-2026",
+      "name": "One Of A Kind Christmas Show",
+      "dateLabel": "Nov 27–Dec 6 · Enercare Centre, Exhibition Place",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-06",
+      "description": "Shop Canadian-made goods from more than 800 artisans. The show also features daily talks, fashion shows, culinary demos and hands-on Creative Lounge workshops; admission requires a ticket.",
+      "categories": [
+        "culture",
+        "design",
+        "business"
+      ],
+      "price": "TICKETED · CHECK CURRENT ADMISSION",
+      "featured": true,
+      "url": "https://oneofakindshow.com/home/",
+      "sourceType": "official"
+    },
+    {
+      "id": "cavalcade-of-lights-2026",
+      "name": "Cavalcade of Lights",
+      "dateLabel": "Opening night Sat Nov 28 · 6–11 PM · Nathan Phillips Square",
+      "startDate": "2026-11-28",
+      "endDate": "2027-01-07",
+      "description": "Toronto’s free holiday season launch with live performances, the official tree-lighting at 6:30 PM, festive installations and public skating. City lights and skating continue through January 7; check the City schedule for updates.",
+      "categories": [
+        "culture",
+        "free",
+        "night"
+      ],
+      "price": "FREE",
+      "featured": true,
+      "url": "https://www.toronto.ca/explore-enjoy/festivals-events/cavalcade-of-lights/",
+      "sourceType": "official"
+    },
+    {
+      "id": "tpl-ai-summit-2026-11-28",
+      "name": "Toronto Public Library AI Summit",
+      "dateLabel": "Sat Nov 28 · 9:30 AM–5 PM · Toronto Reference Library + livestream",
+      "startDate": "2026-11-28",
+      "endDate": "2026-11-28",
+      "description": "A public-facing day of conversations, interactive exhibits and a workshop on Canadian AI innovation, local impact and the public good, with speakers from Ada, Google DeepMind, Vector Institute and more. In-person registration is full; livestream registration is available.",
+      "categories": [
+        "tech",
+        "business",
+        "engineering",
+        "science",
+        "career"
+      ],
+      "price": "IN-PERSON FULL · LIVESTREAM REGISTRATION AVAILABLE",
+      "featured": true,
+      "url": "https://tpl.ca/programs-and-classes/featured/learnai/ai-summit/",
+      "sourceType": "official"
+    },
+    {
+      "id": "evergreen-winter-market-2026",
+      "name": "Evergreen Winter Market",
+      "dateLabel": "Sundays Nov 29, Dec 6, 13 & 20 · 11 AM–5 PM · Evergreen Brick Works",
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-20",
+      "description": "Shop Ontario vintage and artisan vendors, visit the Winter Garden, and enjoy local performances, food stalls and the free drop-in Art Hive. A free shuttle runs between Broadview Station and Evergreen Brick Works.",
+      "categories": [
+        "business",
+        "culture",
+        "free"
+      ],
+      "price": "PAY WHAT YOU CAN · SUGGESTED $5 PER PERSON / $20 PER FAMILY",
+      "featured": true,
+      "url": "https://www.evergreen.ca/evergreen-brick-work/events/winter-market/",
+      "sourceType": "official"
+    },
+    {
+      "id": "ai-kernel-engineering-deep-dive-2026-11-30",
+      "name": "Make Your GPU Earn Its Keep: A Kernel Engineering Deep Dive",
+      "dateLabel": "Mon Nov 30 · 12–1 PM ET · Online",
+      "startDate": "2026-11-30",
+      "endDate": "2026-11-30",
+      "description": "A technical session on profiling GPU workloads and optimizing kernels, including memory hierarchy, coalescing, tiling and tensor-core use. Aimed at engineers comfortable with Python or basic PyTorch; no prior CUDA/C++ experience required.",
+      "categories": [
+        "tech",
+        "engineering",
+        "science",
+        "career"
+      ],
+      "price": "PRICE NOT LISTED · RSVP REQUIRED",
+      "featured": false,
+      "url": "https://www.meetup.com/ai-performance-engineering-toronto/events/317171658/",
+      "sourceType": "official"
+    },
+    {
+      "id": "building-ai-applications-at-scale-toronto-2026-12-01",
+      "name": "Building AI Applications at Scale",
+      "dateLabel": "Tue Dec 1 · 6–9 PM · Startuptive, 123 Edward St.",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "description": "Engineering talks and networking on production AI systems, including real-time data, event-driven architecture, RAG pipelines, observability and open-source infrastructure.",
+      "categories": [
+        "tech",
+        "engineering",
+        "science",
+        "career"
+      ],
+      "price": "PRICE NOT LISTED · REGISTRATION REQUIRED",
+      "featured": false,
+      "url": "https://luma.com/5ihrgof0",
+      "sourceType": "official"
+    },
+    {
+      "id": "producttank-toronto-year-end-social-2026-12-01",
+      "name": "ProductTank Toronto Year-End Social",
+      "dateLabel": "Tue Dec 1 · 7–9 PM · Steadfast Brewing Co.",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "description": "A casual product-community year-end social for catching up, meeting new people and sharing lessons from the year. Drinks are available for purchase; the kitchen will be closed.",
+      "categories": [
+        "business",
+        "tech",
+        "career",
+        "night"
+      ],
+      "price": "PRICE NOT LISTED · DRINKS FOR PURCHASE",
+      "featured": false,
+      "url": "https://www.meetup.com/producttank_toronto/events/317416852/",
+      "sourceType": "official"
+    },
+    {
+      "id": "techto-canadian-rocketships-2026-12-01",
+      "name": "TechTO Canadian Rocketships 2026",
+      "dateLabel": "Tue Dec 1 · from 6:30 PM · Toronto City Hall",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "description": "TechTO’s annual spotlight on fast-growing Canadian startups, with founders, investors, operators and community leaders. The schedule lists open networking, founder presentations and an offsite afterparty; early-bird sales have ended.",
+      "categories": [
+        "tech",
+        "business",
+        "career",
+        "night"
+      ],
+      "price": "TICKETED · EARLY BIRD SALES ENDED · CHECK GENERAL ADMISSION",
+      "featured": true,
+      "url": "https://luma.com/canadian-rocketships-dec-1-2026",
+      "sourceType": "official"
+    },
+    {
+      "id": "cavalcade-free-skate-rentals-2026-12-02",
+      "name": "Cavalcade of Lights: Free Skate Rentals",
+      "dateLabel": "Wed Dec 2 · 7–10 PM · Nathan Phillips Square",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "description": "Wednesday evening public skating with free skate rentals courtesy of Desjardins Financial Group. Check the City’s Cavalcade page for current rink conditions and details.",
+      "categories": [
+        "wellness",
+        "free",
+        "night"
+      ],
+      "price": "FREE SKATE RENTALS · PUBLIC SKATING",
+      "featured": false,
+      "url": "https://www.toronto.ca/explore-enjoy/festivals-events/cavalcade-of-lights/",
+      "sourceType": "official"
+    },
+    {
+      "id": "fleurs-de-villes-joyeux-2026",
+      "name": "Fleurs de Villes JOYEUX",
+      "dateLabel": "Dec 2–6 · Most displays 10 AM–9 PM · Bloor-Yorkville",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-06",
+      "description": "A free self-guided floral trail through Bloor-Yorkville, with more than 25 installations by local floral designers, seasonal displays, carolers and pop-up flower markets. Best explored in daylight.",
+      "categories": [
+        "design",
+        "culture",
+        "free"
+      ],
+      "price": "FREE",
+      "featured": true,
+      "url": "https://www.bloor-yorkville.com/",
+      "sourceType": "official"
+    },
+    {
+      "id": "gtapreneurs-business-networking-2026-12-02",
+      "name": "GTApreneurs Toronto Business Networking",
+      "dateLabel": "Wed Dec 2 · 6–8 PM · The Village Hive Eglinton",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "description": "In-person business networking with open networking, short host presentations, appetizers and refreshments. The venue is a few minutes’ walk east of Eglinton subway station.",
+      "categories": [
+        "business",
+        "career",
+        "night"
+      ],
+      "price": "$22 ADVANCE / $25 EVENT DAY + HST",
+      "featured": false,
+      "url": "https://gtapreneurs.com/product/december-2-2026-toronto-business-networking-event/",
+      "sourceType": "official"
+    },
+    {
+      "id": "health2tech-toronto-2026-12-02",
+      "name": "Health2Tech Toronto",
+      "dateLabel": "Wed Dec 2 · 5:30–8 PM · Goodmans LLP, 333 Bay St.",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "description": "Digital-health kickoff meetup for founders, healthcare professionals and investors. Doors open at 5:30 PM, followed by a talk and networking; registration requires host approval.",
+      "categories": [
+        "tech",
+        "business",
+        "science",
+        "career"
+      ],
+      "price": "PRICE NOT LISTED · HOST APPROVAL REQUIRED",
+      "featured": false,
+      "url": "https://luma.com/t5uh3an6",
+      "sourceType": "official"
+    },
+    {
+      "id": "ute-winter-social-2026-12-02",
+      "name": "U of T Entrepreneurship Winter Social",
+      "dateLabel": "Wed Dec 2 · from 4 PM · University of Toronto Bookstore",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "description": "Meet startup founders, shop gifts from more than 15 startups and connect with the U of T entrepreneurship community at its year-end social. Registration is required; the organizer page does not list a ticket price.",
+      "categories": [
+        "business",
+        "tech",
+        "career"
+      ],
+      "price": "PRICE NOT LISTED · REGISTRATION REQUIRED",
+      "featured": false,
+      "url": "https://luma.com/nlxebgap",
+      "sourceType": "official"
+    },
+    {
+      "id": "women-applying-ai-live-toronto-2026-12-02",
+      "name": "Women Applying AI Live — Toronto Meet-Up",
+      "dateLabel": "Wed Dec 2 · 5–7 PM · Function Bar + Kitchen",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "description": "A casual drop-in community gathering for people curious about AI, working with AI or building AI products. Allies are welcome; registration is required.",
+      "categories": [
+        "tech",
+        "business",
+        "career",
+        "night"
+      ],
+      "price": "FREE · REGISTRATION REQUIRED",
+      "featured": false,
+      "url": "https://luma.com/36hmrllq",
+      "sourceType": "official"
+    },
+    {
+      "id": "one-of-a-kind-browse-boogie-2026-12-03",
+      "name": "Browse & Boogie: One Of A Kind Late Night Shopping Party",
+      "dateLabel": "Thu Dec 3 · 5–11 PM · Enercare Centre, Exhibition Place",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "description": "Disco-inspired late-night shopping with DJ Eric Ling, live music, a vintage fashion show, a holiday drinks demo, giveaways and after-5 PM perks.",
+      "categories": [
+        "culture",
+        "design",
+        "night"
+      ],
+      "price": "TICKETED · CHECK OFFICIAL EVENT PAGE",
+      "featured": false,
+      "url": "https://oneofakindshow.com/home/late-night/",
+      "sourceType": "official"
+    },
+    {
+      "id": "union-winter-roller-skating-2026",
+      "name": "TD Union Winter",
+      "dateLabel": "Dec 3–Jan 31 · Hours and age sessions vary · Union Station",
+      "startDate": "2026-12-03",
+      "endDate": "2027-01-31",
+      "description": "A free indoor roller-skating rink with free skate rentals, lessons, music and special programming. Advance registration secures a two-hour session; limited walk-ins depend on capacity. Saturday evening sessions are 19+.",
+      "categories": [
+        "culture",
+        "free",
+        "wellness",
+        "night"
+      ],
+      "price": "FREE SKATING + RENTALS · ADVANCE REGISTRATION RECOMMENDED",
+      "featured": true,
+      "url": "https://torontounion.ca/tdunionwinter/",
+      "sourceType": "official"
+    },
+    {
+      "id": "ai-builder-cafe-revenue-operations-2026-12-04",
+      "name": "AI Builder Café: Build Your AI Revenue & Operations Team",
+      "dateLabel": "Fri Dec 4 · 10 AM–3:30 PM · Workhaus, 901 King St. W.",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "description": "A hands-on build day for founders, operators, developers and consultants to create AI agents for marketing, sales, customer support and business operations. Bring a laptop and a workflow to work on.",
+      "categories": [
+        "tech",
+        "business",
+        "engineering",
+        "career"
+      ],
+      "price": "FREE GENERAL TICKET SOLD OUT · PAID OPTIONS FROM $20",
+      "featured": true,
+      "url": "https://luma.com/6wd7mggt",
+      "sourceType": "official"
+    },
+    {
+      "id": "cavalcade-menorah-lighting-2026",
+      "name": "Cavalcade of Lights: Menorah Lighting",
+      "dateLabel": "Dec 4–12 · approximately 4 PM nightly · Nathan Phillips Square",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-12",
+      "description": "The City’s official Menorah is illuminated each evening during Hanukkah, with one additional candle lit each night. Part of the free Cavalcade of Lights program.",
+      "categories": [
+        "culture",
+        "free",
+        "night"
+      ],
+      "price": "FREE",
+      "featured": false,
+      "url": "https://www.toronto.ca/explore-enjoy/festivals-events/cavalcade-of-lights/",
+      "sourceType": "official"
+    },
+    {
+      "id": "tpl-art-of-darkness-edgar-allan-poe-2026-12-04",
+      "name": "Art of Darkness: Edgar Allan Poe’s Life & Work",
+      "dateLabel": "Fri Dec 4 · 7–8 PM · Toronto Reference Library",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
+      "description": "An evening Salon Series program exploring Edgar Allan Poe’s life and work. Toronto Public Library lists free reserved tickets for its Salon Series events.",
+      "categories": [
+        "culture",
+        "free",
+        "night"
+      ],
+      "price": "FREE · RESERVE A TICKET",
+      "featured": false,
+      "url": "https://tpl.ca/programs-and-classes/featured/salon-series/",
+      "sourceType": "official"
+    },
+    {
+      "id": "dupont-morning-code-2026-12-05",
+      "name": "Dupont Morning Code",
+      "dateLabel": "Sat Dec 5 · 1–4 PM · Creeds Coffee Bar",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "description": "A welcoming, bring-your-laptop meetup for people interested in code, web development, design, cloud or AI. Attendance is free, with a purchase expected at the café.",
+      "categories": [
+        "tech",
+        "design",
+        "engineering",
+        "career"
+      ],
+      "price": "FREE · PURCHASE FROM VENUE EXPECTED",
+      "featured": false,
+      "url": "https://www.meetup.com/toronto-tech-stack-exchange/events/317442890/",
+      "sourceType": "official"
+    },
+    {
+      "id": "gento-toronto-ai-film-festival-2026-12-05",
+      "name": "GenTO: Toronto AI Film Festival",
+      "dateLabel": "Sat Dec 5 · 11 AM–11 PM · Innis Town Hall",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "description": "A full-day showcase of AI-assisted cinema with short-film screenings, panels, filmmaker Q&As, networking, an awards ceremony and an afterparty. The program includes sessions on AI in arts and culture, VFX and storytelling.",
+      "categories": [
+        "tech",
+        "design",
+        "culture",
+        "night"
+      ],
+      "price": "TICKETED · SEE EVENT PAGE",
+      "featured": true,
+      "url": "https://www.eventbrite.ca/e/gento-toronto-ai-film-festival-tickets-1999269801796",
+      "sourceType": "official"
+    }
+  ]
+}
