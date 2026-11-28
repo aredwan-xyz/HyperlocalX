@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-27T07:57:30-05:00",
-  "windowStart": "2026-11-27",
-  "windowEnd": "2026-12-11",
+  "generatedAt": "2026-11-28T05:32:01-05:00",
+  "windowStart": "2026-11-28",
+  "windowEnd": "2026-12-12",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -173,24 +173,6 @@
       "sourceType": "official"
     },
     {
-      "id": "ecosystem-connects-ai-tpl-2026-11-27",
-      "name": "Ecosystem Connects: AI and Beyond",
-      "dateLabel": "Fri Nov 27 · 9 AM–1 PM · Toronto Reference Library",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-27",
-      "description": "A City of Toronto half-day forum bringing government, industry, academia and startups together to discuss Toronto’s AI and emerging-technology ecosystem, commercialization and investment. Includes a keynote with Xanadu founder Christian Weedbrook. Registration requests require City approval; the venue is the Bram & Bluma Appel Salon.",
-      "categories": [
-        "tech",
-        "business",
-        "science",
-        "career"
-      ],
-      "price": "PRICE NOT LISTED · REGISTRATION + CITY APPROVAL REQUIRED",
-      "featured": true,
-      "url": "https://luma.com/v1hdm2em",
-      "sourceType": "official"
-    },
-    {
       "id": "junction-window-wonderland-2026",
       "name": "Window Wonderland: Junction AR Art Walk",
       "dateLabel": "Nov 27–Jan 31 · Dundas St. W., The Junction",
@@ -206,22 +188,6 @@
       "price": "FREE · FREE ARTIVIVE APP FOR AR LAYER",
       "featured": true,
       "url": "https://torontojunction.ca/window-wonderland-2026",
-      "sourceType": "official"
-    },
-    {
-      "id": "markham-festival-of-lights-2026",
-      "name": "Festival of Lights on Main Street Markham",
-      "dateLabel": "Fri Nov 27 · 5:30–9 PM · Main St Markham, Hwy 7 to Bullock Dr.",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-27",
-      "description": "A Main Street holiday celebration with live performances, a winter-village market, Santa’s arrival, tree lighting and fireworks. The organizer lists several free activities; check details before travelling.",
-      "categories": [
-        "culture",
-        "night"
-      ],
-      "price": "PRICE NOT LISTED · SOME LISTED ACTIVITIES ARE FREE",
-      "featured": true,
-      "url": "https://www.mainstreetmarkham.com/festival-of-lights-2026",
       "sourceType": "official"
     },
     {
@@ -664,6 +630,23 @@
       "sourceType": "official"
     },
     {
+      "id": "startup-valley-pitch-night-2026-12-10",
+      "name": "Startup Pitch & Networking in Toronto",
+      "dateLabel": "Thu Dec 10 · 7 PM · 229 Niagara St.",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-10",
+      "description": "Hear live founder pitches and meet investors, operators and other founders through structured networking. Pitch slots require a separate application. Early bird tiers are sold out.",
+      "categories": [
+        "business",
+        "tech",
+        "career"
+      ],
+      "price": "TICKET REQUIRED · CHECK STANDARD TIER PRICE AND AVAILABILITY",
+      "featured": false,
+      "url": "https://luma.com/ldcns10c",
+      "sourceType": "official"
+    },
+    {
       "id": "gdg-devfest-toronto-2026",
       "name": "Google Developer Group DevFest Toronto",
       "dateLabel": "Fri Dec 11 · 9:30 AM–4 PM · Toronto Pavilion",
@@ -678,6 +661,25 @@
       "price": "PAID TICKET REQUIRED FOR A CONFIRMED SEAT",
       "featured": true,
       "url": "https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-google-developer-group-devfest-toronto-2026/",
+      "sourceType": "official"
+    },
+    {
+      "id": "bentway-winter-skating-opening-2026",
+      "name": "The Bentway Winter Skating Opening Weekend",
+      "dateLabel": "Dec 12–13 · Noon–9 PM · The Bentway Skate Trail",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-13",
+      "description": "Skate the figure-eight trail beneath the Gardiner, hear live DJs and see Odudu Umoessien’s Àdìrẹ on Ice. Bring government-issued ID and sign a waiver to rent skates.",
+      "categories": [
+        "wellness",
+        "culture",
+        "design",
+        "free",
+        "night"
+      ],
+      "price": "FREE TO SKATE · EQUIPMENT RENTALS EXTRA",
+      "featured": true,
+      "url": "https://thebentway.ca/event/winter-skating-opening-weekend/",
       "sourceType": "official"
     }
   ]
