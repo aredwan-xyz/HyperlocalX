@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T05:32:01-05:00",
-  "windowStart": "2026-11-28",
-  "windowEnd": "2026-12-12",
+  "generatedAt": "2026-11-29T11:35:27-05:00",
+  "windowStart": "2026-11-29",
+  "windowEnd": "2026-12-13",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -225,31 +225,12 @@
       "sourceType": "official"
     },
     {
-      "id": "tpl-ai-summit-2026-11-28",
-      "name": "Toronto Public Library AI Summit",
-      "dateLabel": "Sat Nov 28 · 9:30 AM–5 PM · Toronto Reference Library + livestream",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "description": "A public-facing day of conversations, interactive exhibits and a workshop on Canadian AI innovation, local impact and the public good, with speakers from Ada, Google DeepMind, Vector Institute and more. In-person registration is full; livestream registration is available.",
-      "categories": [
-        "tech",
-        "business",
-        "engineering",
-        "science",
-        "career"
-      ],
-      "price": "IN-PERSON FULL · LIVESTREAM REGISTRATION AVAILABLE",
-      "featured": true,
-      "url": "https://tpl.ca/programs-and-classes/featured/learnai/ai-summit/",
-      "sourceType": "official"
-    },
-    {
       "id": "evergreen-winter-market-2026",
       "name": "Evergreen Winter Market",
       "dateLabel": "Sundays Nov 29, Dec 6, 13 & 20 · 11 AM–5 PM · Evergreen Brick Works",
       "startDate": "2026-11-29",
       "endDate": "2026-12-20",
-      "description": "Shop Ontario vintage and artisan vendors, visit the Winter Garden, and enjoy local performances, food stalls and the free drop-in Art Hive. A free shuttle runs between Broadview Station and Evergreen Brick Works.",
+      "description": "Shop Ontario vintage and artisan vendors, hear local performances and visit the free drop-in Art Hive. The Winter Garden runs Nov 29, Dec 6 and Dec 13. Public skating is scheduled for Dec 20, weather permitting. A free shuttle runs from Broadview Station.",
       "categories": [
         "business",
         "culture",
@@ -630,6 +611,23 @@
       "sourceType": "official"
     },
     {
+      "id": "reactor-api-platform-ai-gateway-2026-12-09",
+      "name": "Microsoft Reactor: From API Platform to AI Gateway",
+      "dateLabel": "Wed Dec 9 · 10 AM ET · Online",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "description": "A Spanish-language session on exposing models and tools and managing caching with Azure API Management, API Center and Azure Foundry.",
+      "categories": [
+        "tech",
+        "engineering",
+        "career"
+      ],
+      "price": "SEE ORGANIZER FOR REGISTRATION",
+      "featured": false,
+      "url": "https://www.meetup.com/microsoft-reactor-toronto/events/316484445/",
+      "sourceType": "official"
+    },
+    {
       "id": "startup-valley-pitch-night-2026-12-10",
       "name": "Startup Pitch & Networking in Toronto",
       "dateLabel": "Thu Dec 10 · 7 PM · 229 Niagara St.",
@@ -680,6 +678,23 @@
       "price": "FREE TO SKATE · EQUIPMENT RENTALS EXTRA",
       "featured": true,
       "url": "https://thebentway.ca/event/winter-skating-opening-weekend/",
+      "sourceType": "official"
+    },
+    {
+      "id": "science-centre-kidspark-harbourfront-2026-12-13",
+      "name": "KidSpark & Innovation Station at Harbourfront",
+      "dateLabel": "Sun Dec 13 · 10 AM–5 PM · 235 Queens Quay W.",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "description": "Hands-on science play for families. Build and test a sail or discover the interactive KidSpark exhibits. Space Deck is closed for maintenance during this visit.",
+      "categories": [
+        "science",
+        "engineering",
+        "culture"
+      ],
+      "price": "$10 DURING SPACE DECK CLOSURE · AGES 2 AND UNDER FREE",
+      "featured": false,
+      "url": "https://www.ontariosciencecentre.ca/whats-on/innovation-station",
       "sourceType": "official"
     }
   ]
