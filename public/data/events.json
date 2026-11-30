@@ -1,26 +1,9 @@
 {
-  "generatedAt": "2026-11-29T11:35:27-05:00",
-  "windowStart": "2026-11-29",
-  "windowEnd": "2026-12-13",
+  "generatedAt": "2026-11-30T05:28:35-05:00",
+  "windowStart": "2026-11-30",
+  "windowEnd": "2026-12-14",
   "timezone": "America/Toronto",
   "events": [
-    {
-      "id": "rom-free-main-floor-fall-2026",
-      "name": "ROM Free Main Floor",
-      "dateLabel": "Through Nov 29 · Royal Ontario Museum",
-      "startDate": "2026-09-25",
-      "endDate": "2026-11-29",
-      "description": "Explore the museum’s first-floor galleries and select programs at no cost. Reserve a Free Main Floor ticket in advance; some special exhibitions are excluded.",
-      "categories": [
-        "culture",
-        "science",
-        "free"
-      ],
-      "price": "FREE · ADVANCE TICKET REQUIRED",
-      "featured": true,
-      "url": "https://www.rom.on.ca/whats-on/special-programs/free-main-floor",
-      "sourceType": "official"
-    },
     {
       "id": "toronto-biennial-2026",
       "name": "Toronto Biennial of Art",
@@ -89,22 +72,6 @@
       "sourceType": "official"
     },
     {
-      "id": "gather-in-toronto-market-gallery-2026",
-      "name": "GATHER in Toronto",
-      "dateLabel": "On display through Nov 29 · Wed–Sun, 11 AM–4 PM · Market Gallery",
-      "startDate": "2026-11-16",
-      "endDate": "2026-11-29",
-      "description": "Free exhibition connecting Toronto stories of sport, civic life and community through contemporary art and works from the City’s collections. Above St. Lawrence Market; the gallery is open Wednesday to Sunday.",
-      "categories": [
-        "culture",
-        "free"
-      ],
-      "price": "FREE ADMISSION",
-      "featured": false,
-      "url": "https://www.toronto.ca/explore-enjoy/history-art-culture/museums/market-gallery/",
-      "sourceType": "official"
-    },
-    {
       "id": "st-lawrence-winter-market-2026",
       "name": "St. Lawrence Winter Market",
       "dateLabel": "Nov 19–Dec 22 · Market Street, St. Lawrence Market",
@@ -154,22 +121,6 @@
       "price": "FREE ADMISSION",
       "featured": true,
       "url": "https://www.aurora.ca/recreation-arts-and-culture/specialevents/christmas-market/",
-      "sourceType": "official"
-    },
-    {
-      "id": "clay-space-studio-holiday-sale-2026",
-      "name": "Clay Space Studio Holiday Sale",
-      "dateLabel": "Nov 27–29 · 1324 Gerrard St E.",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-29",
-      "description": "Browse the studio’s 2026 ceramics collection and work by guest potters Dianne Lee and Thomas Bollmann. Hours vary by day; check the organizer page before visiting.",
-      "categories": [
-        "culture",
-        "design"
-      ],
-      "price": "PRICE NOT LISTED",
-      "featured": false,
-      "url": "https://clayspacestudio.com/workshops/clay-space-studio-holiday-sale-2026/",
       "sourceType": "official"
     },
     {
@@ -272,7 +223,7 @@
         "science",
         "career"
       ],
-      "price": "PRICE NOT LISTED · REGISTRATION REQUIRED",
+      "price": "EVENT FULL · WAITLIST ONLY",
       "featured": false,
       "url": "https://luma.com/5ihrgof0",
       "sourceType": "official"
@@ -559,6 +510,23 @@
       "sourceType": "official"
     },
     {
+      "id": "climate-ai-symposium-toronto-2026-12-07",
+      "name": "Climate × AI Symposium",
+      "dateLabel": "Mon Dec 7 · 5:30 PM · Bahen Centre for Information Technology",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-07",
+      "description": "A panel and facilitated discussion on how AI could support climate action and the trade-offs it creates. Environmental organizations, students and technology practitioners are on the programme.",
+      "categories": [
+        "tech",
+        "science",
+        "career"
+      ],
+      "price": "REQUEST TO JOIN · CONFIRM REGISTRATION WITH HOST",
+      "featured": false,
+      "url": "https://luma.com/6f6fhr7o",
+      "sourceType": "official"
+    },
+    {
       "id": "ai-tinkerers-uoft-student-showcase-2026",
       "name": "AI Tinkerers: U of T AI Project Showcase",
       "dateLabel": "Tue Dec 8 · 5 PM · Toronto, venue after approval",
@@ -681,6 +649,21 @@
       "sourceType": "official"
     },
     {
+      "id": "notl-christmas-parade-2026",
+      "name": "Niagara-on-the-Lake Christmas Parade",
+      "dateLabel": "Sat Dec 12 · 11 AM–1 PM · Old Town, Niagara-on-the-Lake",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "description": "Watch floats and community performers on the Old Town route, then explore the heritage district. The town advises checking the parade map and road closures before driving.",
+      "categories": [
+        "culture"
+      ],
+      "price": "CHECK ORGANIZER DETAILS",
+      "featured": false,
+      "url": "https://www.notl.com/christmas-parade",
+      "sourceType": "official"
+    },
+    {
       "id": "science-centre-kidspark-harbourfront-2026-12-13",
       "name": "KidSpark & Innovation Station at Harbourfront",
       "dateLabel": "Sun Dec 13 · 10 AM–5 PM · 235 Queens Quay W.",
@@ -695,6 +678,23 @@
       "price": "$10 DURING SPACE DECK CLOSURE · AGES 2 AND UNDER FREE",
       "featured": false,
       "url": "https://www.ontariosciencecentre.ca/whats-on/innovation-station",
+      "sourceType": "official"
+    },
+    {
+      "id": "opera-pub-holiday-tranzac-2026",
+      "name": "Opera Pub Holiday Edition",
+      "dateLabel": "Mon Dec 14 · 7 PM · Tranzac Club, 292 Brunswick Ave.",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "description": "Against the Grain Theatre brings live opera to the Tranzac. Registration is optional and does not reserve a seat. Arrive early if you want to sit.",
+      "categories": [
+        "culture",
+        "free",
+        "night"
+      ],
+      "price": "FREE ENTRY",
+      "featured": true,
+      "url": "https://atgtheatre.com/upcoming/opera-pub/",
       "sourceType": "official"
     }
   ]
