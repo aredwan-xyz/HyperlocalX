@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T05:28:35-05:00",
-  "windowStart": "2026-11-30",
-  "windowEnd": "2026-12-14",
+  "generatedAt": "2026-12-01T05:34:51-05:00",
+  "windowStart": "2026-12-01",
+  "windowEnd": "2026-12-15",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -190,42 +190,6 @@
       "price": "PAY WHAT YOU CAN · SUGGESTED $5 PER PERSON / $20 PER FAMILY",
       "featured": true,
       "url": "https://www.evergreen.ca/evergreen-brick-work/events/winter-market/",
-      "sourceType": "official"
-    },
-    {
-      "id": "ai-kernel-engineering-deep-dive-2026-11-30",
-      "name": "Make Your GPU Earn Its Keep: A Kernel Engineering Deep Dive",
-      "dateLabel": "Mon Nov 30 · 12–1 PM ET · Online",
-      "startDate": "2026-11-30",
-      "endDate": "2026-11-30",
-      "description": "A technical session on profiling GPU workloads and optimizing kernels, including memory hierarchy, coalescing, tiling and tensor-core use. Aimed at engineers comfortable with Python or basic PyTorch; no prior CUDA/C++ experience required.",
-      "categories": [
-        "tech",
-        "engineering",
-        "science",
-        "career"
-      ],
-      "price": "PRICE NOT LISTED · RSVP REQUIRED",
-      "featured": false,
-      "url": "https://www.meetup.com/ai-performance-engineering-toronto/events/317171658/",
-      "sourceType": "official"
-    },
-    {
-      "id": "building-ai-applications-at-scale-toronto-2026-12-01",
-      "name": "Building AI Applications at Scale",
-      "dateLabel": "Tue Dec 1 · 6–9 PM · Startuptive, 123 Edward St.",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "description": "Engineering talks and networking on production AI systems, including real-time data, event-driven architecture, RAG pipelines, observability and open-source infrastructure.",
-      "categories": [
-        "tech",
-        "engineering",
-        "science",
-        "career"
-      ],
-      "price": "EVENT FULL · WAITLIST ONLY",
-      "featured": false,
-      "url": "https://luma.com/5ihrgof0",
       "sourceType": "official"
     },
     {
@@ -695,6 +659,39 @@
       "price": "FREE ENTRY",
       "featured": true,
       "url": "https://atgtheatre.com/upcoming/opera-pub/",
+      "sourceType": "official"
+    },
+    {
+      "id": "toronto-startup-ecosystem-night-2026-12-15",
+      "name": "Toronto Startup Ecosystem Night",
+      "dateLabel": "Tue Dec 15 · 4–7 PM · EY, 100 Adelaide St W.",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "description": "Early-stage founder pitches, roundtable booths and networking with investors, incubators and operators. Founders who want to pitch must apply separately by Dec 6.",
+      "categories": [
+        "business",
+        "tech",
+        "career"
+      ],
+      "price": "REQUEST TO JOIN · HOST APPROVAL REQUIRED",
+      "featured": true,
+      "url": "https://luma.com/kgxn3biz",
+      "sourceType": "official"
+    },
+    {
+      "id": "tso-messiah-2026-12-15",
+      "name": "Toronto Symphony Orchestra: Messiah",
+      "dateLabel": "Tue Dec 15 · 7:30 PM · Roy Thomson Hall",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "description": "Hear Handel’s Messiah with the Toronto Symphony Orchestra, Toronto Mendelssohn Choir and guest soloists. The organizer lists additional performances on select dates through Dec 20.",
+      "categories": [
+        "culture",
+        "night"
+      ],
+      "price": "PAID TICKETS · CHECK AVAILABLE SEATS AND PRICES",
+      "featured": true,
+      "url": "https://my.tso.ca/4138",
       "sourceType": "official"
     }
   ]
