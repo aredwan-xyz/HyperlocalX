@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T05:34:51-05:00",
-  "windowStart": "2026-12-01",
-  "windowEnd": "2026-12-15",
+  "generatedAt": "2026-12-02T05:31:41-05:00",
+  "windowStart": "2026-12-02",
+  "windowEnd": "2026-12-16",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -193,42 +193,6 @@
       "sourceType": "official"
     },
     {
-      "id": "producttank-toronto-year-end-social-2026-12-01",
-      "name": "ProductTank Toronto Year-End Social",
-      "dateLabel": "Tue Dec 1 · 7–9 PM · Steadfast Brewing Co.",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "description": "A casual product-community year-end social for catching up, meeting new people and sharing lessons from the year. Drinks are available for purchase; the kitchen will be closed.",
-      "categories": [
-        "business",
-        "tech",
-        "career",
-        "night"
-      ],
-      "price": "PRICE NOT LISTED · DRINKS FOR PURCHASE",
-      "featured": false,
-      "url": "https://www.meetup.com/producttank_toronto/events/317416852/",
-      "sourceType": "official"
-    },
-    {
-      "id": "techto-canadian-rocketships-2026-12-01",
-      "name": "TechTO Canadian Rocketships 2026",
-      "dateLabel": "Tue Dec 1 · from 6:30 PM · Toronto City Hall",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "description": "TechTO’s annual spotlight on fast-growing Canadian startups, with founders, investors, operators and community leaders. The schedule lists open networking, founder presentations and an offsite afterparty; early-bird sales have ended.",
-      "categories": [
-        "tech",
-        "business",
-        "career",
-        "night"
-      ],
-      "price": "TICKETED · EARLY BIRD SALES ENDED · CHECK GENERAL ADMISSION",
-      "featured": true,
-      "url": "https://luma.com/canadian-rocketships-dec-1-2026",
-      "sourceType": "official"
-    },
-    {
       "id": "cavalcade-free-skate-rentals-2026-12-02",
       "name": "Cavalcade of Lights: Free Skate Rentals",
       "dateLabel": "Wed Dec 2 · 7–10 PM · Nathan Phillips Square",
@@ -280,27 +244,9 @@
       "sourceType": "official"
     },
     {
-      "id": "health2tech-toronto-2026-12-02",
-      "name": "Health2Tech Toronto",
-      "dateLabel": "Wed Dec 2 · 5:30–8 PM · Goodmans LLP, 333 Bay St.",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-02",
-      "description": "Digital-health kickoff meetup for founders, healthcare professionals and investors. Doors open at 5:30 PM, followed by a talk and networking; registration requires host approval.",
-      "categories": [
-        "tech",
-        "business",
-        "science",
-        "career"
-      ],
-      "price": "PRICE NOT LISTED · HOST APPROVAL REQUIRED",
-      "featured": false,
-      "url": "https://luma.com/t5uh3an6",
-      "sourceType": "official"
-    },
-    {
       "id": "ute-winter-social-2026-12-02",
       "name": "U of T Entrepreneurship Winter Social",
-      "dateLabel": "Wed Dec 2 · from 4 PM · University of Toronto Bookstore",
+      "dateLabel": "Wed Dec 2 · 4–6 PM · University of Toronto Bookstore",
       "startDate": "2026-12-02",
       "endDate": "2026-12-02",
       "description": "Meet startup founders, shop gifts from more than 15 startups and connect with the U of T entrepreneurship community at its year-end social. Registration is required; the organizer page does not list a ticket price.",
@@ -311,7 +257,7 @@
       ],
       "price": "PRICE NOT LISTED · REGISTRATION REQUIRED",
       "featured": false,
-      "url": "https://luma.com/nlxebgap",
+      "url": "https://entrepreneurs.utoronto.ca/event/ute-winter-social/",
       "sourceType": "official"
     },
     {
@@ -692,6 +638,57 @@
       "price": "PAID TICKETS · CHECK AVAILABLE SEATS AND PRICES",
       "featured": true,
       "url": "https://my.tso.ca/4138",
+      "sourceType": "official"
+    },
+    {
+      "id": "the-stop-cozy-kitchen-holiday-cooking-2026-12-16",
+      "name": "Cozy Kitchen: Holiday Cooking",
+      "dateLabel": "Wed Dec 16 · 3–5:30 PM · Wychwood Open Doors",
+      "description": "Cook a holiday meal together at The Stop’s community kitchen at 729 St. Clair Ave. W. Open to everyone. Email communitykitchens@thestop.org to register.",
+      "categories": [
+        "wellness",
+        "culture"
+      ],
+      "price": "REGISTRATION REQUIRED · CHECK WITH HOST",
+      "featured": false,
+      "url": "https://www.thestop.org/wp-content/uploads/The-Stop-Community-Kitchens-Calendar-2026.pdf#page=1",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "sourceType": "official"
+    },
+    {
+      "id": "queens-park-festive-lights-2026-12-16",
+      "name": "Festive Lights at Queen’s Park",
+      "dateLabel": "Wed Dec 16 · 5–8 PM · Ontario Legislative Building",
+      "description": "See the illuminated grounds and enjoy carollers and crafts. Last entry is 7:30 PM. Registration is encouraged. Building entry requires security screening and physical government-issued photo ID for visitors over 16.",
+      "categories": [
+        "culture",
+        "free",
+        "night"
+      ],
+      "price": "FREE · REGISTRATION ENCOURAGED",
+      "featured": true,
+      "url": "https://www.ola.org/en/office-assembly/whats-happening/festive-lights-queens-park",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "sourceType": "official"
+    },
+    {
+      "id": "intel-developers-meetup-agents-in-production-2026-12-16",
+      "name": "Intel Developers’ Meetup: Agents in Production",
+      "dateLabel": "Wed Dec 16 · 6:30–8:30 PM · TIFF Lightbox",
+      "description": "TorontoAI and Intel host an evening of technical talks, discussion and networking on running AI agents in production. Request a spot through the host’s registration page.",
+      "categories": [
+        "tech",
+        "engineering",
+        "career",
+        "night"
+      ],
+      "price": "HOST APPROVAL REQUIRED · CHECK PRICE",
+      "featured": true,
+      "url": "https://luma.com/8g2zoue5",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
       "sourceType": "official"
     }
   ]
