@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T05:31:41-05:00",
-  "windowStart": "2026-12-02",
-  "windowEnd": "2026-12-16",
+  "generatedAt": "2026-12-03T05:45:59-05:00",
+  "windowStart": "2026-12-03",
+  "windowEnd": "2026-12-17",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -193,23 +193,6 @@
       "sourceType": "official"
     },
     {
-      "id": "cavalcade-free-skate-rentals-2026-12-02",
-      "name": "Cavalcade of Lights: Free Skate Rentals",
-      "dateLabel": "Wed Dec 2 · 7–10 PM · Nathan Phillips Square",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-02",
-      "description": "Wednesday evening public skating with free skate rentals courtesy of Desjardins Financial Group. Check the City’s Cavalcade page for current rink conditions and details.",
-      "categories": [
-        "wellness",
-        "free",
-        "night"
-      ],
-      "price": "FREE SKATE RENTALS · PUBLIC SKATING",
-      "featured": false,
-      "url": "https://www.toronto.ca/explore-enjoy/festivals-events/cavalcade-of-lights/",
-      "sourceType": "official"
-    },
-    {
       "id": "fleurs-de-villes-joyeux-2026",
       "name": "Fleurs de Villes JOYEUX",
       "dateLabel": "Dec 2–6 · Most displays 10 AM–9 PM · Bloor-Yorkville",
@@ -224,58 +207,6 @@
       "price": "FREE",
       "featured": true,
       "url": "https://www.bloor-yorkville.com/",
-      "sourceType": "official"
-    },
-    {
-      "id": "gtapreneurs-business-networking-2026-12-02",
-      "name": "GTApreneurs Toronto Business Networking",
-      "dateLabel": "Wed Dec 2 · 6–8 PM · The Village Hive Eglinton",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-02",
-      "description": "In-person business networking with open networking, short host presentations, appetizers and refreshments. The venue is a few minutes’ walk east of Eglinton subway station.",
-      "categories": [
-        "business",
-        "career",
-        "night"
-      ],
-      "price": "$22 ADVANCE / $25 EVENT DAY + HST",
-      "featured": false,
-      "url": "https://gtapreneurs.com/product/december-2-2026-toronto-business-networking-event/",
-      "sourceType": "official"
-    },
-    {
-      "id": "ute-winter-social-2026-12-02",
-      "name": "U of T Entrepreneurship Winter Social",
-      "dateLabel": "Wed Dec 2 · 4–6 PM · University of Toronto Bookstore",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-02",
-      "description": "Meet startup founders, shop gifts from more than 15 startups and connect with the U of T entrepreneurship community at its year-end social. Registration is required; the organizer page does not list a ticket price.",
-      "categories": [
-        "business",
-        "tech",
-        "career"
-      ],
-      "price": "PRICE NOT LISTED · REGISTRATION REQUIRED",
-      "featured": false,
-      "url": "https://entrepreneurs.utoronto.ca/event/ute-winter-social/",
-      "sourceType": "official"
-    },
-    {
-      "id": "women-applying-ai-live-toronto-2026-12-02",
-      "name": "Women Applying AI Live — Toronto Meet-Up",
-      "dateLabel": "Wed Dec 2 · 5–7 PM · Function Bar + Kitchen",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-02",
-      "description": "A casual drop-in community gathering for people curious about AI, working with AI or building AI products. Allies are welcome; registration is required.",
-      "categories": [
-        "tech",
-        "business",
-        "career",
-        "night"
-      ],
-      "price": "FREE · REGISTRATION REQUIRED",
-      "featured": false,
-      "url": "https://luma.com/36hmrllq",
       "sourceType": "official"
     },
     {
@@ -319,14 +250,14 @@
       "dateLabel": "Fri Dec 4 · 10 AM–3:30 PM · Workhaus, 901 King St. W.",
       "startDate": "2026-12-04",
       "endDate": "2026-12-04",
-      "description": "A hands-on build day for founders, operators, developers and consultants to create AI agents for marketing, sales, customer support and business operations. Bring a laptop and a workflow to work on.",
+      "description": "Bring a project to TorontoStarts’ build day for AI workflows in sales, marketing and operations. General Builder ticket sales have ended on the organizer page. Check the Guided Build Session ticket for remaining availability.",
       "categories": [
         "tech",
         "business",
         "engineering",
         "career"
       ],
-      "price": "FREE GENERAL TICKET SOLD OUT · PAID OPTIONS FROM $20",
+      "price": "CHECK CURRENT TICKET OPTIONS WITH ORGANIZER",
       "featured": true,
       "url": "https://luma.com/6wd7mggt",
       "sourceType": "official"
@@ -381,6 +312,22 @@
       "price": "FREE · RESERVE A TICKET",
       "featured": false,
       "url": "https://tpl.ca/programs-and-classes/featured/salon-series/",
+      "sourceType": "official"
+    },
+    {
+      "id": "mississauga-festival-of-trees-2026",
+      "name": "Mississauga Festival of Trees",
+      "dateLabel": "Dec 4–13 · Small Arms Inspection Building · Mississauga",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-13",
+      "description": "See artist-designed tree installations and seasonal light displays. Artisan and food markets run Dec 4–6 and Dec 11–13. Check the organizer for daily exhibition hours and workshop registration.",
+      "categories": [
+        "culture",
+        "design"
+      ],
+      "price": "PAY WHAT YOU CAN · SOME WORKSHOPS COST EXTRA",
+      "featured": true,
+      "url": "https://www.creativehub1352.ca/mft-faqs",
       "sourceType": "official"
     },
     {
@@ -591,6 +538,22 @@
       "sourceType": "official"
     },
     {
+      "id": "tpl-cyanotype-workshop-2026-12-13",
+      "name": "Cyanotype Workshop",
+      "dateLabel": "Sun Dec 13 · 1–1:30 PM · Toronto Reference Library",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "description": "Try an early photographic printing technique using objects or silhouettes. Materials are provided. The library lists this workshop for adults and requires registration.",
+      "categories": [
+        "design",
+        "culture"
+      ],
+      "price": "RESERVE A SPOT WITH THE LIBRARY",
+      "featured": false,
+      "url": "https://tpl.bibliocommons.com/v2/events/6b0b4cc6be13a7003363dee1",
+      "sourceType": "official"
+    },
+    {
       "id": "opera-pub-holiday-tranzac-2026",
       "name": "Opera Pub Holiday Edition",
       "dateLabel": "Mon Dec 14 · 7 PM · Tranzac Club, 292 Brunswick Ave.",
@@ -689,6 +652,40 @@
       "url": "https://luma.com/8g2zoue5",
       "startDate": "2026-12-16",
       "endDate": "2026-12-16",
+      "sourceType": "official"
+    },
+    {
+      "id": "torontoai-ai-engineer-career-webinar-2026-12-17",
+      "name": "How to Land an AI Engineer Job in 2027",
+      "dateLabel": "Thu Dec 17 · 6 PM ET · Online",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "description": "TorontoAI hosts a free live webinar for career changers and job seekers covering AI engineering skills, portfolio projects and interview prep. The presenter will also introduce beCloudReady’s bootcamp.",
+      "categories": [
+        "career",
+        "engineering",
+        "tech",
+        "free"
+      ],
+      "price": "FREE WEBINAR · REGISTRATION REQUIRED",
+      "featured": false,
+      "url": "https://luma.com/uph4ph5f",
+      "sourceType": "official"
+    },
+    {
+      "id": "good-lovelies-holiday-concert-2026-12-17",
+      "name": "Good Lovelies Holiday Concert",
+      "dateLabel": "Thu Dec 17 · 8 PM · Massey Hall",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "description": "The Canadian vocal trio celebrates 20 years together with holiday classics, winter favourites and original songs.",
+      "categories": [
+        "culture",
+        "night"
+      ],
+      "price": "PAID TICKETS · CHECK AVAILABLE SEATS AND PRICES",
+      "featured": true,
+      "url": "https://masseyhall.mhrth.com/tickets/good-lovelies/",
       "sourceType": "official"
     }
   ]
