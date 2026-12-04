@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T05:45:59-05:00",
-  "windowStart": "2026-12-03",
-  "windowEnd": "2026-12-17",
+  "generatedAt": "2026-12-04T06:03:17-05:00",
+  "windowStart": "2026-12-04",
+  "windowEnd": "2026-12-18",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -206,24 +206,7 @@
       ],
       "price": "FREE",
       "featured": true,
-      "url": "https://www.bloor-yorkville.com/",
-      "sourceType": "official"
-    },
-    {
-      "id": "one-of-a-kind-browse-boogie-2026-12-03",
-      "name": "Browse & Boogie: One Of A Kind Late Night Shopping Party",
-      "dateLabel": "Thu Dec 3 · 5–11 PM · Enercare Centre, Exhibition Place",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "description": "Disco-inspired late-night shopping with DJ Eric Ling, live music, a vintage fashion show, a holiday drinks demo, giveaways and after-5 PM perks.",
-      "categories": [
-        "culture",
-        "design",
-        "night"
-      ],
-      "price": "TICKETED · CHECK OFFICIAL EVENT PAGE",
-      "featured": false,
-      "url": "https://oneofakindshow.com/home/late-night/",
+      "url": "https://www.bloor-yorkville.com/fleursdevillesjoyeux/index.php",
       "sourceType": "official"
     },
     {
@@ -242,24 +225,6 @@
       "price": "FREE SKATING + RENTALS · ADVANCE REGISTRATION RECOMMENDED",
       "featured": true,
       "url": "https://torontounion.ca/tdunionwinter/",
-      "sourceType": "official"
-    },
-    {
-      "id": "ai-builder-cafe-revenue-operations-2026-12-04",
-      "name": "AI Builder Café: Build Your AI Revenue & Operations Team",
-      "dateLabel": "Fri Dec 4 · 10 AM–3:30 PM · Workhaus, 901 King St. W.",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-04",
-      "description": "Bring a project to TorontoStarts’ build day for AI workflows in sales, marketing and operations. General Builder ticket sales have ended on the organizer page. Check the Guided Build Session ticket for remaining availability.",
-      "categories": [
-        "tech",
-        "business",
-        "engineering",
-        "career"
-      ],
-      "price": "CHECK CURRENT TICKET OPTIONS WITH ORGANIZER",
-      "featured": true,
-      "url": "https://luma.com/6wd7mggt",
       "sourceType": "official"
     },
     {
@@ -686,6 +651,39 @@
       "price": "PAID TICKETS · CHECK AVAILABLE SEATS AND PRICES",
       "featured": true,
       "url": "https://masseyhall.mhrth.com/tickets/good-lovelies/",
+      "sourceType": "official"
+    },
+    {
+      "id": "tpl-introduction-to-3d-design-with-tinkercad-2026-12-18",
+      "name": "Introduction to 3D Design with Tinkercad",
+      "dateLabel": "Fri Dec 18 · 6–7 PM · Toronto Reference Library",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "description": "Learn how to combine simple shapes into 3D models in a browser-based design tool. Toronto Public Library lists this session for teens and adults and requires registration.",
+      "categories": [
+        "design",
+        "engineering",
+        "tech"
+      ],
+      "price": "REGISTRATION REQUIRED",
+      "featured": false,
+      "url": "https://tpl.bibliocommons.com/v2/events/6b05ee65614b8b0045f9fb47",
+      "sourceType": "official"
+    },
+    {
+      "id": "jstjr-dprtmnt-toronto-2026-12-18",
+      "name": "JSTJR at DPRTMNT",
+      "dateLabel": "Fri Dec 18 · 10:30 PM · DPRTMNT",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "description": "JSTJR plays a late-night electronic music set at DPRTMNT on Adelaide Street West. Check the venue’s ticket link for availability and entry requirements.",
+      "categories": [
+        "night",
+        "culture"
+      ],
+      "price": "PAID TICKETS · CHECK VENUE FOR PRICES",
+      "featured": false,
+      "url": "https://dprtmnt.com/events/",
       "sourceType": "official"
     }
   ]
