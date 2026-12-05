@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T06:03:17-05:00",
-  "windowStart": "2026-12-04",
-  "windowEnd": "2026-12-18",
+  "generatedAt": "2026-12-05T08:17:23-05:00",
+  "windowStart": "2026-12-05",
+  "windowEnd": "2026-12-19",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -94,7 +94,7 @@
       "dateLabel": "Nov 20–Dec 20 · Fri 5–9 PM, Sat noon–9 PM, Sun noon–6 PM",
       "startDate": "2026-11-20",
       "endDate": "2026-12-20",
-      "description": "A waterfront winter festival with festive performances, lights, fire shows, roaming circus performers, a seasonal market and family activities. Festival admission is free; some related events may have separate admission.",
+      "description": "A waterfront winter festival with performances, lights, a market and family activities. Also at Harbourfront Centre on Dec 19, Young Teesh plays house, disco and R&B at the free DJ Skate Night from 8 to 10 PM.",
       "categories": [
         "culture",
         "free",
@@ -263,23 +263,6 @@
       "sourceType": "official"
     },
     {
-      "id": "tpl-art-of-darkness-edgar-allan-poe-2026-12-04",
-      "name": "Art of Darkness: Edgar Allan Poe’s Life & Work",
-      "dateLabel": "Fri Dec 4 · 7–8 PM · Toronto Reference Library",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-04",
-      "description": "An evening Salon Series program exploring Edgar Allan Poe’s life and work. Toronto Public Library lists free reserved tickets for its Salon Series events.",
-      "categories": [
-        "culture",
-        "free",
-        "night"
-      ],
-      "price": "FREE · RESERVE A TICKET",
-      "featured": false,
-      "url": "https://tpl.ca/programs-and-classes/featured/salon-series/",
-      "sourceType": "official"
-    },
-    {
       "id": "mississauga-festival-of-trees-2026",
       "name": "Mississauga Festival of Trees",
       "dateLabel": "Dec 4–13 · Small Arms Inspection Building · Mississauga",
@@ -301,14 +284,14 @@
       "dateLabel": "Sat Dec 5 · 1–4 PM · Creeds Coffee Bar",
       "startDate": "2026-12-05",
       "endDate": "2026-12-05",
-      "description": "A welcoming, bring-your-laptop meetup for people interested in code, web development, design, cloud or AI. Attendance is free, with a purchase expected at the café.",
+      "description": "Bring a laptop to discuss coding, web development, design, cloud or AI. All skill levels are welcome. The host requires a purchase from the café, which accepts cards only.",
       "categories": [
         "tech",
         "design",
         "engineering",
         "career"
       ],
-      "price": "FREE · PURCHASE FROM VENUE EXPECTED",
+      "price": "FREE MEETUP · CAFÉ PURCHASE REQUIRED",
       "featured": false,
       "url": "https://www.meetup.com/toronto-tech-stack-exchange/events/317442890/",
       "sourceType": "official"
@@ -684,6 +667,24 @@
       "price": "PAID TICKETS · CHECK VENUE FOR PRICES",
       "featured": false,
       "url": "https://dprtmnt.com/events/",
+      "sourceType": "official"
+    },
+    {
+      "id": "enterprise-ai-summit-toronto-2026-12-19",
+      "name": "Enterprise AI Summit Toronto 2026",
+      "dateLabel": "Sat Dec 19 · Metro Toronto Convention Centre",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "description": "Stage-X brings industry teams together to discuss enterprise AI use cases, data readiness and pilot projects. Register with the organizer and check the latest agenda.",
+      "categories": [
+        "tech",
+        "business",
+        "engineering",
+        "free"
+      ],
+      "price": "FREE · REGISTRATION REQUIRED",
+      "featured": true,
+      "url": "https://luma.com/holekiwg",
       "sourceType": "official"
     }
   ]
