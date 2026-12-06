@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T08:17:23-05:00",
-  "windowStart": "2026-12-05",
-  "windowEnd": "2026-12-19",
+  "generatedAt": "2026-12-06T07:34:47-05:00",
+  "windowStart": "2026-12-06",
+  "windowEnd": "2026-12-20",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -279,42 +279,6 @@
       "sourceType": "official"
     },
     {
-      "id": "dupont-morning-code-2026-12-05",
-      "name": "Dupont Morning Code",
-      "dateLabel": "Sat Dec 5 · 1–4 PM · Creeds Coffee Bar",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "description": "Bring a laptop to discuss coding, web development, design, cloud or AI. All skill levels are welcome. The host requires a purchase from the café, which accepts cards only.",
-      "categories": [
-        "tech",
-        "design",
-        "engineering",
-        "career"
-      ],
-      "price": "FREE MEETUP · CAFÉ PURCHASE REQUIRED",
-      "featured": false,
-      "url": "https://www.meetup.com/toronto-tech-stack-exchange/events/317442890/",
-      "sourceType": "official"
-    },
-    {
-      "id": "gento-toronto-ai-film-festival-2026-12-05",
-      "name": "GenTO: Toronto AI Film Festival",
-      "dateLabel": "Sat Dec 5 · 11 AM–11 PM · Innis Town Hall",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "description": "A full-day showcase of AI-assisted cinema with short-film screenings, panels, filmmaker Q&As, networking, an awards ceremony and an afterparty. The program includes sessions on AI in arts and culture, VFX and storytelling.",
-      "categories": [
-        "tech",
-        "design",
-        "culture",
-        "night"
-      ],
-      "price": "TICKETED · SEE EVENT PAGE",
-      "featured": true,
-      "url": "https://www.eventbrite.ca/e/gento-toronto-ai-film-festival-tickets-1999269801796",
-      "sourceType": "official"
-    },
-    {
       "id": "climate-ai-symposium-toronto-2026-12-07",
       "name": "Climate × AI Symposium",
       "dateLabel": "Mon Dec 7 · 5:30 PM · Bahen Centre for Information Technology",
@@ -541,14 +505,14 @@
       "dateLabel": "Tue Dec 15 · 7:30 PM · Roy Thomson Hall",
       "startDate": "2026-12-15",
       "endDate": "2026-12-15",
-      "description": "Hear Handel’s Messiah with the Toronto Symphony Orchestra, Toronto Mendelssohn Choir and guest soloists. The organizer lists additional performances on select dates through Dec 20.",
+      "description": "Hear Handel’s Messiah with the Toronto Symphony Orchestra, Toronto Mendelssohn Choir and guest soloists. The opening performance is Dec 15. The TSO also lists performances Dec 16, 18 and 19 at 7:30 PM and Dec 20 at 3 PM.",
       "categories": [
         "culture",
         "night"
       ],
       "price": "PAID TICKETS · CHECK AVAILABLE SEATS AND PRICES",
       "featured": true,
-      "url": "https://my.tso.ca/4138",
+      "url": "https://my.tso.ca/overview/4138",
       "sourceType": "official"
     },
     {
@@ -685,6 +649,39 @@
       "price": "FREE · REGISTRATION REQUIRED",
       "featured": true,
       "url": "https://luma.com/holekiwg",
+      "sourceType": "official"
+    },
+    {
+      "id": "toronto-botanical-garden-holiday-ecomarket-2026-12-18",
+      "name": "Toronto Botanical Garden Holiday EcoMarket",
+      "dateLabel": "Dec 18–20 · Fri 2–6 PM, Sat–Sun 10 AM–4 PM · Toronto Botanical Garden",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-20",
+      "description": "Browse gifts from local makers in the visitor centre and outdoor courtyards. The weekend features drop-in crafting and music, and a food court sells local bites.",
+      "categories": [
+        "culture",
+        "design",
+        "free"
+      ],
+      "price": "FREE ADMISSION",
+      "featured": true,
+      "url": "https://torontobotanicalgarden.ca/enjoy/special-events/holiday-market-open-house/",
+      "sourceType": "official"
+    },
+    {
+      "id": "rom-raptors-fierce-feathered-dinosaurs-2026-12-19",
+      "name": "Raptors: Fierce & Feathered Dinosaurs",
+      "dateLabel": "Opens Sat Dec 19 · Royal Ontario Museum",
+      "startDate": "2026-12-19",
+      "endDate": "2027-09-06",
+      "description": "Explore fossils and casts of raptor dinosaurs and learn how these prehistoric animals are related to living birds.",
+      "categories": [
+        "science",
+        "culture"
+      ],
+      "price": "$13 EXHIBITION SURCHARGE · FREE FOR ROM MEMBERS",
+      "featured": true,
+      "url": "https://www.rom.on.ca/whats-on/exhibitions/raptors-fierce-feathered-dinosaurs",
       "sourceType": "official"
     }
   ]
