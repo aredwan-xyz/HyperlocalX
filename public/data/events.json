@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T07:34:47-05:00",
-  "windowStart": "2026-12-06",
-  "windowEnd": "2026-12-20",
+  "generatedAt": "2026-12-07T06:12:24-05:00",
+  "windowStart": "2026-12-07",
+  "windowEnd": "2026-12-21",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -106,24 +106,6 @@
       "sourceType": "official"
     },
     {
-      "id": "aurora-christmas-market-2026",
-      "name": "Aurora Christmas Market",
-      "dateLabel": "Nov 27–29 & Dec 4–6 · 5–8:30 PM · Aurora Town Square",
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-06",
-      "description": "A free two-weekend GTA holiday market with seasonal vendors, food, hands-on workshops and activities. Different vendors are on site each night.",
-      "categories": [
-        "culture",
-        "design",
-        "free",
-        "night"
-      ],
-      "price": "FREE ADMISSION",
-      "featured": true,
-      "url": "https://www.aurora.ca/recreation-arts-and-culture/specialevents/christmas-market/",
-      "sourceType": "official"
-    },
-    {
       "id": "junction-window-wonderland-2026",
       "name": "Window Wonderland: Junction AR Art Walk",
       "dateLabel": "Nov 27–Jan 31 · Dundas St. W., The Junction",
@@ -139,23 +121,6 @@
       "price": "FREE · FREE ARTIVIVE APP FOR AR LAYER",
       "featured": true,
       "url": "https://torontojunction.ca/window-wonderland-2026",
-      "sourceType": "official"
-    },
-    {
-      "id": "one-of-a-kind-christmas-show-2026",
-      "name": "One Of A Kind Christmas Show",
-      "dateLabel": "Nov 27–Dec 6 · Enercare Centre, Exhibition Place",
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-06",
-      "description": "Shop Canadian-made goods from more than 800 artisans. The show also features daily talks, fashion shows, culinary demos and hands-on Creative Lounge workshops; admission requires a ticket.",
-      "categories": [
-        "culture",
-        "design",
-        "business"
-      ],
-      "price": "TICKETED · CHECK CURRENT ADMISSION",
-      "featured": true,
-      "url": "https://oneofakindshow.com/home/",
       "sourceType": "official"
     },
     {
@@ -193,23 +158,6 @@
       "sourceType": "official"
     },
     {
-      "id": "fleurs-de-villes-joyeux-2026",
-      "name": "Fleurs de Villes JOYEUX",
-      "dateLabel": "Dec 2–6 · Most displays 10 AM–9 PM · Bloor-Yorkville",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-06",
-      "description": "A free self-guided floral trail through Bloor-Yorkville, with more than 25 installations by local floral designers, seasonal displays, carolers and pop-up flower markets. Best explored in daylight.",
-      "categories": [
-        "design",
-        "culture",
-        "free"
-      ],
-      "price": "FREE",
-      "featured": true,
-      "url": "https://www.bloor-yorkville.com/fleursdevillesjoyeux/index.php",
-      "sourceType": "official"
-    },
-    {
       "id": "union-winter-roller-skating-2026",
       "name": "TD Union Winter",
       "dateLabel": "Dec 3–Jan 31 · Hours and age sessions vary · Union Station",
@@ -242,24 +190,6 @@
       "price": "FREE",
       "featured": false,
       "url": "https://www.toronto.ca/explore-enjoy/festivals-events/cavalcade-of-lights/",
-      "sourceType": "official"
-    },
-    {
-      "id": "fort-york-winter-fair-and-market-2026",
-      "name": "Fort York Winter Fair & Market",
-      "dateLabel": "Dec 4–6 · Fort York National Historic Site",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-06",
-      "description": "Shop local makers, hear live music and take a guided tour amid the historic buildings. Friday 4–10 p.m., Saturday noon–10 p.m. and Sunday noon–6 p.m.",
-      "categories": [
-        "culture",
-        "design",
-        "free",
-        "night"
-      ],
-      "price": "FREE ADMISSION",
-      "featured": true,
-      "url": "https://www.cityplacefortyorkbia.com/copy-of-art-and-events",
       "sourceType": "official"
     },
     {
@@ -516,6 +446,23 @@
       "sourceType": "official"
     },
     {
+      "id": "holiday-fair-in-the-square-2026-12-15",
+      "name": "Holiday Fair in the Square",
+      "dateLabel": "Dec 15–20 · Weekdays 4–10 PM, weekend noon–10 PM · Sankofa Square",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-20",
+      "description": "Visit the outdoor artisan market, try curling and warm up by a firepit. The fair also runs Dec 10–13 and closes Dec 14. Epilepsy Toronto produces the event.",
+      "categories": [
+        "culture",
+        "free",
+        "night"
+      ],
+      "price": "FREE ADMISSION · SOME ATTRACTIONS COST EXTRA",
+      "featured": false,
+      "url": "https://fairinthesquare.ca/faq",
+      "sourceType": "official"
+    },
+    {
       "id": "the-stop-cozy-kitchen-holiday-cooking-2026-12-16",
       "name": "Cozy Kitchen: Holiday Cooking",
       "dateLabel": "Wed Dec 16 · 3–5:30 PM · Wychwood Open Doors",
@@ -601,6 +548,23 @@
       "sourceType": "official"
     },
     {
+      "id": "rbg-winter-wonders-2026-12-17",
+      "name": "Winter Wonders at Royal Botanical Gardens",
+      "dateLabel": "Dec 17–23 · Timed entry from 5:30 PM · Hendrie Park, Burlington",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-23",
+      "description": "Walk through illuminated installations at Hendrie Park, then browse the indoor botanical displays. Enter through RBG Centre at 680 Plains Road West. Other dates are listed by the gardens.",
+      "categories": [
+        "culture",
+        "wellness",
+        "night"
+      ],
+      "price": "PAID TIMED TICKET REQUIRED",
+      "featured": true,
+      "url": "https://www.rbg.ca/events-experiences/featured-experiences/winter-wonders/",
+      "sourceType": "official"
+    },
+    {
       "id": "tpl-introduction-to-3d-design-with-tinkercad-2026-12-18",
       "name": "Introduction to 3D Design with Tinkercad",
       "dateLabel": "Fri Dec 18 · 6–7 PM · Toronto Reference Library",
@@ -634,6 +598,23 @@
       "sourceType": "official"
     },
     {
+      "id": "toronto-botanical-garden-holiday-ecomarket-2026-12-18",
+      "name": "Toronto Botanical Garden Holiday EcoMarket",
+      "dateLabel": "Dec 18–20 · Fri 2–6 PM, Sat–Sun 10 AM–4 PM · Toronto Botanical Garden",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-20",
+      "description": "Browse gifts from local makers in the visitor centre and outdoor courtyards. The weekend features drop-in crafting and music, and a food court sells local bites.",
+      "categories": [
+        "culture",
+        "design",
+        "free"
+      ],
+      "price": "FREE ADMISSION",
+      "featured": true,
+      "url": "https://torontobotanicalgarden.ca/enjoy/special-events/holiday-market-open-house/",
+      "sourceType": "official"
+    },
+    {
       "id": "enterprise-ai-summit-toronto-2026-12-19",
       "name": "Enterprise AI Summit Toronto 2026",
       "dateLabel": "Sat Dec 19 · Metro Toronto Convention Centre",
@@ -652,23 +633,6 @@
       "sourceType": "official"
     },
     {
-      "id": "toronto-botanical-garden-holiday-ecomarket-2026-12-18",
-      "name": "Toronto Botanical Garden Holiday EcoMarket",
-      "dateLabel": "Dec 18–20 · Fri 2–6 PM, Sat–Sun 10 AM–4 PM · Toronto Botanical Garden",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-20",
-      "description": "Browse gifts from local makers in the visitor centre and outdoor courtyards. The weekend features drop-in crafting and music, and a food court sells local bites.",
-      "categories": [
-        "culture",
-        "design",
-        "free"
-      ],
-      "price": "FREE ADMISSION",
-      "featured": true,
-      "url": "https://torontobotanicalgarden.ca/enjoy/special-events/holiday-market-open-house/",
-      "sourceType": "official"
-    },
-    {
       "id": "rom-raptors-fierce-feathered-dinosaurs-2026-12-19",
       "name": "Raptors: Fierce & Feathered Dinosaurs",
       "dateLabel": "Opens Sat Dec 19 · Royal Ontario Museum",
@@ -682,6 +646,40 @@
       "price": "$13 EXHIBITION SURCHARGE · FREE FOR ROM MEMBERS",
       "featured": true,
       "url": "https://www.rom.on.ca/whats-on/exhibitions/raptors-fierce-feathered-dinosaurs",
+      "sourceType": "official"
+    },
+    {
+      "id": "civic-tech-toronto-holiday-party-2026-12-20",
+      "name": "Civic Tech Toronto Holiday Party",
+      "dateLabel": "Sun Dec 20 · Noon–4 PM · 1RG",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "description": "Meet people working on civic technology over holiday treats and hot drinks. The host welcomes guests and requests registration. The venue entrances have steps.",
+      "categories": [
+        "tech",
+        "career",
+        "culture"
+      ],
+      "price": "REGISTER WITH HOST",
+      "featured": false,
+      "url": "https://luma.com/civic-space-holiday-2026",
+      "sourceType": "official"
+    },
+    {
+      "id": "kensington-market-winter-solstice-parade-2026-12-21",
+      "name": "Kensington Market Winter Solstice Parade",
+      "dateLabel": "Mon Dec 21 · 6–9:30 PM · Kensington Market",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
+      "description": "Red Pepper Spectacle Arts marks the winter solstice with a lantern-lit procession, live performers and a finale in Alexandra Park. Check the organizer’s page for parade details.",
+      "categories": [
+        "culture",
+        "free",
+        "night"
+      ],
+      "price": "FREE",
+      "featured": true,
+      "url": "https://www.redpepperspectacle.com/kensington-market-winter-solstice.html",
       "sourceType": "official"
     }
   ]
