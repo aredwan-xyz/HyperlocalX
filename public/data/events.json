@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T06:12:24-05:00",
-  "windowStart": "2026-12-07",
-  "windowEnd": "2026-12-21",
+  "generatedAt": "2026-12-08T05:27:43-05:00",
+  "windowStart": "2026-12-08",
+  "windowEnd": "2026-12-22",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -126,10 +126,10 @@
     {
       "id": "cavalcade-of-lights-2026",
       "name": "Cavalcade of Lights",
-      "dateLabel": "Opening night Sat Nov 28 · 6–11 PM · Nathan Phillips Square",
+      "dateLabel": "Through Jan 7 · Installations lit daily 6–11 PM · Nathan Phillips Square",
       "startDate": "2026-11-28",
       "endDate": "2027-01-07",
-      "description": "Toronto’s free holiday season launch with live performances, the official tree-lighting at 6:30 PM, festive installations and public skating. City lights and skating continue through January 7; check the City schedule for updates.",
+      "description": "Visit the illuminated art and holiday tree at Nathan Phillips Square. The City reports that the outdoor rink is closed for a mechanical issue. Check the City’s alert before planning to skate.",
       "categories": [
         "culture",
         "free",
@@ -209,23 +209,6 @@
       "sourceType": "official"
     },
     {
-      "id": "climate-ai-symposium-toronto-2026-12-07",
-      "name": "Climate × AI Symposium",
-      "dateLabel": "Mon Dec 7 · 5:30 PM · Bahen Centre for Information Technology",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "description": "A panel and facilitated discussion on how AI could support climate action and the trade-offs it creates. Environmental organizations, students and technology practitioners are on the programme.",
-      "categories": [
-        "tech",
-        "science",
-        "career"
-      ],
-      "price": "REQUEST TO JOIN · CONFIRM REGISTRATION WITH HOST",
-      "featured": false,
-      "url": "https://luma.com/6f6fhr7o",
-      "sourceType": "official"
-    },
-    {
       "id": "ai-tinkerers-uoft-student-showcase-2026",
       "name": "AI Tinkerers: U of T AI Project Showcase",
       "dateLabel": "Tue Dec 8 · 5 PM · Toronto, venue after approval",
@@ -258,23 +241,6 @@
       "price": "REGISTRATION REQUIRED",
       "featured": false,
       "url": "https://luma.com/o4i33x3v",
-      "sourceType": "official"
-    },
-    {
-      "id": "cavalcade-free-skate-rentals-2026-12-09",
-      "name": "Cavalcade of Lights: Free Skate Rentals",
-      "dateLabel": "Wed Dec 9 · 7–10 PM · Nathan Phillips Square",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
-      "description": "Skate beneath the Cavalcade lights at Nathan Phillips Square. Free rentals are scheduled for this Wednesday evening.",
-      "categories": [
-        "free",
-        "wellness",
-        "night"
-      ],
-      "price": "FREE SKATE RENTALS",
-      "featured": false,
-      "url": "https://www.toronto.ca/explore-enjoy/festivals-events/cavalcade-of-lights/",
       "sourceType": "official"
     },
     {
@@ -680,6 +646,41 @@
       "price": "FREE",
       "featured": true,
       "url": "https://www.redpepperspectacle.com/kensington-market-winter-solstice.html",
+      "sourceType": "official"
+    },
+    {
+      "id": "blue-mountain-village-holiday-magic-2026-12-22",
+      "name": "Holiday Magic at Blue Mountain Village",
+      "dateLabel": "Tue Dec 22 · Live music noon–2 PM, light trail dusk–10 PM · Blue Mountain Village",
+      "description": "Make an Ontario day trip for Emily Power’s noon set at the Subaru Stage and the evening Holiday Magic Light Trail.",
+      "categories": [
+        "culture",
+        "night",
+        "wellness"
+      ],
+      "price": "CHECK VILLAGE FOR ACTIVITY PRICES",
+      "featured": false,
+      "url": "https://www.bluemountainvillage.ca/api/media/file/Dec%20Schedule%201%20-%20REVISED.pdf#page=1",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "sourceType": "official"
+    },
+    {
+      "id": "ascent-valley-startup-pitch-toronto-2026-12-22",
+      "name": "Ascent Valley Startup Pitch Night",
+      "dateLabel": "Tue Dec 22 · 7–10 PM · Blood Brothers Brewing",
+      "description": "Meet founders and other people working in tech, hear five short startup pitches and join discussions at topic tables. The ticket page lists entry for ages 21 and up.",
+      "categories": [
+        "business",
+        "tech",
+        "career",
+        "night"
+      ],
+      "price": "TICKET REQUIRED · CHECK CURRENT TIERS",
+      "featured": true,
+      "url": "https://ascentvalley.com/events/startup-pitch-events-toronto-dec22",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
       "sourceType": "official"
     }
   ]
