@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T05:27:43-05:00",
-  "windowStart": "2026-12-08",
-  "windowEnd": "2026-12-22",
+  "generatedAt": "2026-12-09T07:26:11-05:00",
+  "windowStart": "2026-12-09",
+  "windowEnd": "2026-12-23",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -209,47 +209,12 @@
       "sourceType": "official"
     },
     {
-      "id": "ai-tinkerers-uoft-student-showcase-2026",
-      "name": "AI Tinkerers: U of T AI Project Showcase",
-      "dateLabel": "Tue Dec 8 · 5 PM · Toronto, venue after approval",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "description": "See University of Toronto student AI projects and meet local builders. Check the confirmed finish time with the organizer.",
-      "categories": [
-        "tech",
-        "engineering",
-        "science",
-        "career"
-      ],
-      "price": "ORGANIZER APPROVAL REQUIRED",
-      "featured": false,
-      "url": "https://toronto.aitinkerers.org/p/ai-tinkerers-uof-t-student-project-showcase",
-      "sourceType": "official"
-    },
-    {
-      "id": "mindstone-december-ai-meetup-toronto-2026",
-      "name": "Mindstone Toronto December AI Meetup",
-      "dateLabel": "Tue Dec 8 · 6–9 PM · St. Paul’s Bloor Street",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "description": "Practical AI talks cover building with language models and using AI at work, followed by time to meet other attendees.",
-      "categories": [
-        "tech",
-        "career",
-        "business"
-      ],
-      "price": "REGISTRATION REQUIRED",
-      "featured": false,
-      "url": "https://luma.com/o4i33x3v",
-      "sourceType": "official"
-    },
-    {
       "id": "reactor-api-platform-ai-gateway-2026-12-09",
       "name": "Microsoft Reactor: From API Platform to AI Gateway",
-      "dateLabel": "Wed Dec 9 · 10 AM ET · Online",
+      "dateLabel": "Wed Dec 9 · 10–11 AM ET · Online in Spanish",
       "startDate": "2026-12-09",
       "endDate": "2026-12-09",
-      "description": "A Spanish-language session on exposing models and tools and managing caching with Azure API Management, API Center and Azure Foundry.",
+      "description": "A Spanish-language Microsoft Reactor livestream on using Azure API Management, API Center and Azure Foundry to expose AI services and manage token costs.",
       "categories": [
         "tech",
         "engineering",
@@ -257,7 +222,7 @@
       ],
       "price": "SEE ORGANIZER FOR REGISTRATION",
       "featured": false,
-      "url": "https://www.meetup.com/microsoft-reactor-toronto/events/316484445/",
+      "url": "https://developer.microsoft.com/en-us/reactor/events/27593/",
       "sourceType": "official"
     },
     {
@@ -681,6 +646,38 @@
       "url": "https://ascentvalley.com/events/startup-pitch-events-toronto-dec22",
       "startDate": "2026-12-22",
       "endDate": "2026-12-22",
+      "sourceType": "official"
+    },
+    {
+      "id": "queens-park-festive-lights-daytime-2026-12-21",
+      "name": "Festive Lights at Queen’s Park: Daytime Program",
+      "dateLabel": "Dec 21–23 · 11 AM–5 PM · Ontario Legislative Building",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-23",
+      "description": "Visit the legislative chamber, hear carollers and try family crafts. Last entry is 4 PM. Registration is encouraged. Visitors over 16 need physical government-issued photo ID for building entry.",
+      "categories": [
+        "culture",
+        "free"
+      ],
+      "price": "FREE · REGISTRATION ENCOURAGED",
+      "featured": true,
+      "url": "https://www.ola.org/en/office-assembly/whats-happening/festive-lights-queens-park",
+      "sourceType": "official"
+    },
+    {
+      "id": "tpl-elf-matinee-high-park-2026-12-23",
+      "name": "Elf Holiday Matinee",
+      "dateLabel": "Wed Dec 23 · 2–4 PM · High Park Library",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "description": "Drop in for a family screening of Elf (PG) at the High Park branch on Roncesvalles Avenue. Children attend with a caregiver.",
+      "categories": [
+        "culture",
+        "free"
+      ],
+      "price": "FREE DROP-IN",
+      "featured": false,
+      "url": "https://tpl.bibliocommons.com/v2/events/6aeb8c8cad402765915630fd",
       "sourceType": "official"
     }
   ]
