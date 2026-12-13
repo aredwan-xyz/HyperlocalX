@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T07:26:11-05:00",
-  "windowStart": "2026-12-09",
-  "windowEnd": "2026-12-23",
+  "generatedAt": "2026-12-12T23:49:28-05:00",
+  "windowStart": "2026-12-12",
+  "windowEnd": "2026-12-26",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -206,57 +206,6 @@
       "price": "PAY WHAT YOU CAN · SOME WORKSHOPS COST EXTRA",
       "featured": true,
       "url": "https://www.creativehub1352.ca/mft-faqs",
-      "sourceType": "official"
-    },
-    {
-      "id": "reactor-api-platform-ai-gateway-2026-12-09",
-      "name": "Microsoft Reactor: From API Platform to AI Gateway",
-      "dateLabel": "Wed Dec 9 · 10–11 AM ET · Online in Spanish",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-09",
-      "description": "A Spanish-language Microsoft Reactor livestream on using Azure API Management, API Center and Azure Foundry to expose AI services and manage token costs.",
-      "categories": [
-        "tech",
-        "engineering",
-        "career"
-      ],
-      "price": "SEE ORGANIZER FOR REGISTRATION",
-      "featured": false,
-      "url": "https://developer.microsoft.com/en-us/reactor/events/27593/",
-      "sourceType": "official"
-    },
-    {
-      "id": "startup-valley-pitch-night-2026-12-10",
-      "name": "Startup Pitch & Networking in Toronto",
-      "dateLabel": "Thu Dec 10 · 7 PM · 229 Niagara St.",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-10",
-      "description": "Hear live founder pitches and meet investors, operators and other founders through structured networking. Pitch slots require a separate application. Early bird tiers are sold out.",
-      "categories": [
-        "business",
-        "tech",
-        "career"
-      ],
-      "price": "TICKET REQUIRED · CHECK STANDARD TIER PRICE AND AVAILABILITY",
-      "featured": false,
-      "url": "https://luma.com/ldcns10c",
-      "sourceType": "official"
-    },
-    {
-      "id": "gdg-devfest-toronto-2026",
-      "name": "Google Developer Group DevFest Toronto",
-      "dateLabel": "Fri Dec 11 · 9:30 AM–4 PM · Toronto Pavilion",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "description": "GDG Cloud Toronto hosts keynotes, Google Cloud and AI workshops, and networking at 190 Railside Rd. The organizer requires an Eventbrite ticket for a confirmed seat.",
-      "categories": [
-        "tech",
-        "engineering",
-        "career"
-      ],
-      "price": "PAID TICKET REQUIRED FOR A CONFIRMED SEAT",
-      "featured": true,
-      "url": "https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-google-developer-group-devfest-toronto-2026/",
       "sourceType": "official"
     },
     {
@@ -678,6 +627,55 @@
       "price": "FREE DROP-IN",
       "featured": false,
       "url": "https://tpl.bibliocommons.com/v2/events/6aeb8c8cad402765915630fd",
+      "sourceType": "official"
+    },
+    {
+      "id": "queens-park-festive-lights-2026-12-19",
+      "name": "Festive Lights at Queen’s Park: Saturday Program",
+      "dateLabel": "Sat Dec 19 · 11 AM–5 PM · Ontario Legislative Building",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "description": "Explore the decorated Legislative Building, hear carollers and try family crafts. Last entry is 4 PM. Building entry requires security screening and physical government-issued photo ID for visitors over 16.",
+      "categories": [
+        "culture",
+        "free"
+      ],
+      "price": "FREE · REGISTRATION ENCOURAGED",
+      "featured": true,
+      "url": "https://www.ola.org/en/office-assembly/whats-happening/festive-lights-queens-park",
+      "sourceType": "official"
+    },
+    {
+      "id": "ontario-science-centre-space-deck-winter-break-2026-12-26",
+      "name": "Space Deck at Harbourfront Centre",
+      "dateLabel": "Dec 26–30 · 10 AM–6 PM · Harbourfront Centre",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-30",
+      "description": "Explore hands-on exhibits about satellites, the Moon and the northern lights, and visit the planetarium at the Ontario Science Centre’s waterfront location.",
+      "categories": [
+        "science",
+        "engineering"
+      ],
+      "price": "$15 INCLUDING TAX · AGES 2 AND UNDER FREE",
+      "featured": true,
+      "url": "https://www.ontariosciencecentre.ca/whats-on/space-deck",
+      "sourceType": "official"
+    },
+    {
+      "id": "harbourfront-soul-kitchen-rnb-on-ice-2026-12-26",
+      "name": "DJ Skate Night: Soul Kitchen R&B on Ice",
+      "dateLabel": "Sat Dec 26 · 8–10 PM · Harbourfront Centre",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "description": "Skate to soul and R&B with DJ Skitz at the outdoor Jumpstart Community Rink. Harbourfront lists free Saturday skate rentals.",
+      "categories": [
+        "night",
+        "free",
+        "wellness"
+      ],
+      "price": "FREE · NO TICKET REQUIRED",
+      "featured": true,
+      "url": "https://harbourfrontcentre.com/event/dj-skate-night-soul-kitchen-rnb-on-ice/",
       "sourceType": "official"
     }
   ]
