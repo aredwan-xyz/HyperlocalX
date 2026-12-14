@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T06:59:01-05:00",
-  "windowStart": "2026-12-13",
-  "windowEnd": "2026-12-27",
+  "generatedAt": "2026-12-14T08:11:43-05:00",
+  "windowStart": "2026-12-14",
+  "windowEnd": "2026-12-28",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -176,74 +176,6 @@
       "sourceType": "official"
     },
     {
-      "id": "mississauga-festival-of-trees-2026",
-      "name": "Mississauga Festival of Trees",
-      "dateLabel": "Dec 4–13 · Small Arms Inspection Building · Mississauga",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-13",
-      "description": "See artist-designed tree installations and seasonal light displays. Artisan and food markets run Dec 4–6 and Dec 11–13. Check the organizer for daily exhibition hours and workshop registration.",
-      "categories": [
-        "culture",
-        "design"
-      ],
-      "price": "PAY WHAT YOU CAN · SOME WORKSHOPS COST EXTRA",
-      "featured": true,
-      "url": "https://www.creativehub1352.ca/mft-faqs",
-      "sourceType": "official"
-    },
-    {
-      "id": "bentway-winter-skating-opening-2026",
-      "name": "The Bentway Winter Skating Opening Weekend",
-      "dateLabel": "Dec 12–13 · Noon–9 PM · The Bentway Skate Trail",
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-13",
-      "description": "Skate the figure-eight trail beneath the Gardiner, hear live DJs and see Odudu Umoessien’s Àdìrẹ on Ice. Bring government-issued ID and sign a waiver to rent skates.",
-      "categories": [
-        "wellness",
-        "culture",
-        "design",
-        "free",
-        "night"
-      ],
-      "price": "FREE TO SKATE · EQUIPMENT RENTALS EXTRA",
-      "featured": true,
-      "url": "https://thebentway.ca/event/winter-skating-opening-weekend/",
-      "sourceType": "official"
-    },
-    {
-      "id": "science-centre-kidspark-harbourfront-2026-12-13",
-      "name": "KidSpark & Innovation Station at Harbourfront",
-      "dateLabel": "Sun Dec 13 · 10 AM–5 PM · 235 Queens Quay W.",
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "Hands-on science play for families. Build and test a sail or discover the interactive KidSpark exhibits. Space Deck is closed for maintenance during this visit.",
-      "categories": [
-        "science",
-        "engineering",
-        "culture"
-      ],
-      "price": "$10 DURING SPACE DECK CLOSURE · AGES 2 AND UNDER FREE",
-      "featured": false,
-      "url": "https://www.ontariosciencecentre.ca/whats-on/innovation-station",
-      "sourceType": "official"
-    },
-    {
-      "id": "tpl-cyanotype-workshop-2026-12-13",
-      "name": "Cyanotype Workshop",
-      "dateLabel": "Sun Dec 13 · 1–2 PM · Toronto Reference Library",
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "description": "Try an early photographic printing technique using objects or silhouettes. Materials are provided. The library lists this workshop for adults and requires registration.",
-      "categories": [
-        "design",
-        "culture"
-      ],
-      "price": "REGISTRATION FULL · CHECK LIBRARY WAITLIST",
-      "featured": false,
-      "url": "https://tpl.bibliocommons.com/v2/events/6b0b4cc6be13a7003363dee1",
-      "sourceType": "official"
-    },
-    {
       "id": "opera-pub-holiday-tranzac-2026",
       "name": "Opera Pub Holiday Edition",
       "dateLabel": "Mon Dec 14 · 7 PM · Tranzac Club, 292 Brunswick Ave.",
@@ -266,7 +198,7 @@
       "dateLabel": "Tue Dec 15 · 4–7 PM · EY, 100 Adelaide St W.",
       "startDate": "2026-12-15",
       "endDate": "2026-12-15",
-      "description": "Early-stage founder pitches, roundtable booths and networking with investors, incubators and operators. Founders who want to pitch must apply separately by Dec 6.",
+      "description": "Early-stage founder pitches, roundtable booths and networking with investors, incubators and operators. Attendance requires host approval.",
       "categories": [
         "business",
         "tech",
@@ -676,6 +608,73 @@
       "price": "$20 TICKET · MEAL EXTRA · HOST APPROVAL REQUIRED",
       "featured": true,
       "url": "https://luma.com/38nba0qj",
+      "sourceType": "official"
+    },
+    {
+      "id": "techbeat-sec-holiday-mixer-2026-12-17",
+      "name": "TechBeat × Startup Ecosystem Canada Holiday Mixer",
+      "dateLabel": "Thu Dec 17 · 6–10 PM · Arta Gallery, Distillery District",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "description": "Meet founders, investors and tech operators at an end-of-year mixer with an open bar, light bites and a DJ. Follow the gallery entrance directions in your ticket confirmation.",
+      "categories": [
+        "tech",
+        "business",
+        "night"
+      ],
+      "price": "PAID TICKET · CHECK CURRENT PRICE",
+      "featured": false,
+      "url": "https://www.eventbrite.ca/e/techbeat-x-sec-holiday-mixer-2026-open-bar-tickets-2006027891424",
+      "sourceType": "official"
+    },
+    {
+      "id": "rbg-winter-wonders-2026-12-27",
+      "name": "Winter Wonders at Royal Botanical Gardens",
+      "dateLabel": "Dec 27–30 · Timed evening entry · Hendrie Park, Burlington",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-30",
+      "description": "Follow outdoor light installations through Hendrie Park and explore the indoor displays at RBG Centre. Check timed ticket availability before travelling.",
+      "categories": [
+        "culture",
+        "wellness",
+        "night"
+      ],
+      "price": "PAID TIMED TICKET REQUIRED",
+      "featured": true,
+      "url": "https://www.rbg.ca/events-experiences/featured-experiences/winter-wonders/",
+      "sourceType": "official"
+    },
+    {
+      "id": "aga-khan-winter-holiday-crafts-2026-12-27",
+      "name": "Winter Holiday Arts & Crafts at Aga Khan Museum",
+      "dateLabel": "Dec 27–30 · 11 AM–3 PM · Aga Khan Museum Atrium",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-30",
+      "description": "Drop in for free hands-on arts and crafts for all ages. The museum also runs separate holiday workshops with their own booking details.",
+      "categories": [
+        "design",
+        "culture",
+        "free"
+      ],
+      "price": "FREE ATRIUM ACTIVITIES",
+      "featured": false,
+      "url": "https://agakhanmuseum.org/whats-on/winter-holiday-activities/",
+      "sourceType": "official"
+    },
+    {
+      "id": "horseshoe-generator-party-horshack-2026-12-28",
+      "name": "Generator Party and Horshack at Horseshoe Tavern",
+      "dateLabel": "Mon Dec 28 · Doors 8 PM · Horseshoe Tavern",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
+      "description": "A double bill at Horseshoe Tavern featuring Generator Party and Horshack. The venue requires photo ID and admission is 19+.",
+      "categories": [
+        "culture",
+        "night"
+      ],
+      "price": "$20 LISTED BY VENUE · 19+ WITH PHOTO ID",
+      "featured": false,
+      "url": "https://horseshoetavern.com/event/generator-party-horshack",
       "sourceType": "official"
     }
   ]
