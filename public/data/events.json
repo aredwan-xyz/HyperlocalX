@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T08:11:43-05:00",
-  "windowStart": "2026-12-14",
-  "windowEnd": "2026-12-28",
+  "generatedAt": "2026-12-15T07:06:49-05:00",
+  "windowStart": "2026-12-15",
+  "windowEnd": "2026-12-29",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -176,35 +176,18 @@
       "sourceType": "official"
     },
     {
-      "id": "opera-pub-holiday-tranzac-2026",
-      "name": "Opera Pub Holiday Edition",
-      "dateLabel": "Mon Dec 14 · 7 PM · Tranzac Club, 292 Brunswick Ave.",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-14",
-      "description": "Against the Grain Theatre brings live opera to the Tranzac. Registration is optional and does not reserve a seat. Arrive early if you want to sit.",
-      "categories": [
-        "culture",
-        "free",
-        "night"
-      ],
-      "price": "FREE ENTRY",
-      "featured": true,
-      "url": "https://atgtheatre.com/upcoming/opera-pub/",
-      "sourceType": "official"
-    },
-    {
       "id": "toronto-startup-ecosystem-night-2026-12-15",
       "name": "Toronto Startup Ecosystem Night",
       "dateLabel": "Tue Dec 15 · 4–7 PM · EY, 100 Adelaide St W.",
       "startDate": "2026-12-15",
       "endDate": "2026-12-15",
-      "description": "Early-stage founder pitches, roundtable booths and networking with investors, incubators and operators. Attendance requires host approval.",
+      "description": "Early-stage founder pitches, roundtable booths and networking with investors, incubators and operators. Registration is full. The organizer offers a waitlist.",
       "categories": [
         "business",
         "tech",
         "career"
       ],
-      "price": "REQUEST TO JOIN · HOST APPROVAL REQUIRED",
+      "price": "REGISTRATION FULL · JOIN WAITLIST",
       "featured": true,
       "url": "https://luma.com/kgxn3biz",
       "sourceType": "official"
@@ -675,6 +658,22 @@
       "price": "$20 LISTED BY VENUE · 19+ WITH PHOTO ID",
       "featured": false,
       "url": "https://horseshoetavern.com/event/generator-party-horshack",
+      "sourceType": "official"
+    },
+    {
+      "id": "aga-khan-mosaic-workshop-2026-12-29",
+      "name": "Fasayfisa’: Introduction to Mosaic Workshop",
+      "dateLabel": "Tue Dec 29 · 1 PM · Aga Khan Museum",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "description": "Make a mosaic at this hands-on museum workshop. Materials are included. Children 12 and under need a caregiver with them, and both require tickets.",
+      "categories": [
+        "design",
+        "culture"
+      ],
+      "price": "$20 PER PERSON · TICKET REQUIRED",
+      "featured": false,
+      "url": "https://agakhanmuseum.org/whats-on/2026-holiday-fasayfisa-mosaic-workshop/",
       "sourceType": "official"
     }
   ]
