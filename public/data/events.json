@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T07:06:49-05:00",
-  "windowStart": "2026-12-15",
-  "windowEnd": "2026-12-29",
+  "generatedAt": "2026-12-16T08:43:32-05:00",
+  "windowStart": "2026-12-16",
+  "windowEnd": "2026-12-30",
   "timezone": "America/Toronto",
   "events": [
     {
@@ -173,39 +173,6 @@
       "price": "FREE SKATING + RENTALS · ADVANCE REGISTRATION RECOMMENDED",
       "featured": true,
       "url": "https://torontounion.ca/tdunionwinter/",
-      "sourceType": "official"
-    },
-    {
-      "id": "toronto-startup-ecosystem-night-2026-12-15",
-      "name": "Toronto Startup Ecosystem Night",
-      "dateLabel": "Tue Dec 15 · 4–7 PM · EY, 100 Adelaide St W.",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "description": "Early-stage founder pitches, roundtable booths and networking with investors, incubators and operators. Registration is full. The organizer offers a waitlist.",
-      "categories": [
-        "business",
-        "tech",
-        "career"
-      ],
-      "price": "REGISTRATION FULL · JOIN WAITLIST",
-      "featured": true,
-      "url": "https://luma.com/kgxn3biz",
-      "sourceType": "official"
-    },
-    {
-      "id": "tso-messiah-2026-12-15",
-      "name": "Toronto Symphony Orchestra: Messiah",
-      "dateLabel": "Tue Dec 15 · 7:30 PM · Roy Thomson Hall",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "description": "Hear Handel’s Messiah with the Toronto Symphony Orchestra, Toronto Mendelssohn Choir and guest soloists. The opening performance is Dec 15. The TSO also lists performances Dec 16, 18 and 19 at 7:30 PM and Dec 20 at 3 PM.",
-      "categories": [
-        "culture",
-        "night"
-      ],
-      "price": "PAID TICKETS · CHECK AVAILABLE SEATS AND PRICES",
-      "featured": true,
-      "url": "https://my.tso.ca/overview/4138",
       "sourceType": "official"
     },
     {
@@ -674,6 +641,40 @@
       "price": "$20 PER PERSON · TICKET REQUIRED",
       "featured": false,
       "url": "https://agakhanmuseum.org/whats-on/2026-holiday-fasayfisa-mosaic-workshop/",
+      "sourceType": "official"
+    },
+    {
+      "id": "rom-for-the-holidays-2026",
+      "name": "ROM for the Holidays",
+      "dateLabel": "Dec 26–Jan 3 · Royal Ontario Museum",
+      "startDate": "2026-12-26",
+      "endDate": "2027-01-03",
+      "description": "Make wearable raptor claws, try family dinosaur yoga and catch live performances. The museum posts a daily schedule. Check admission and any separate exhibition tickets before visiting.",
+      "categories": [
+        "science",
+        "culture",
+        "design",
+        "wellness"
+      ],
+      "price": "MUSEUM ADMISSION · CHECK TICKET OPTIONS",
+      "featured": true,
+      "url": "https://www.rom.on.ca/whats-on/special-programs/rom-holidays",
+      "sourceType": "official"
+    },
+    {
+      "id": "horseshoe-betweenmas-2026-12-30",
+      "name": "Betweenmas at Horseshoe Tavern",
+      "dateLabel": "Wed Dec 30 · Doors 8 PM · Horseshoe Tavern",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "description": "Never Better, Nonflict and Dan Hendrik share the bill at Horseshoe Tavern. The venue requires photo ID for this 19+ show.",
+      "categories": [
+        "culture",
+        "night"
+      ],
+      "price": "$12 LISTED BY VENUE · 19+ WITH PHOTO ID",
+      "featured": false,
+      "url": "https://horseshoetavern.com/event/betweenmas-never-better-nonflict-dan-hendrik",
       "sourceType": "official"
     }
   ]
